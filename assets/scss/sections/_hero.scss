@@ -1,0 +1,60 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.hero {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 800 / 1200;
+        width: 100%;
+        background:
+            linear-gradient(to bottom, black, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)),
+            url('../../assets/images/couple/hero.jpg') no-repeat 27% 100% / 130%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        flex-direction: column;
+        color: #ffffffff;
+        padding-top: 15%;
+
+        .divider {
+            margin-bottom: 2%;
+
+            img {
+                max-width: 73px;
+            }
+        }
+
+        .welcome,
+        .date {
+            font-size: 15px;
+            text-transform: uppercase;
+            font-family: $font-lora;
+            font-weight: 300;
+        }
+
+        .couple-name {
+            font-family: $font-QerginasFrenchstyle;
+            font-size: 32px;
+            line-height: 1.5;
+        }
+
+
+        @media (max-width: 500px) {
+            .divider {
+                img {
+                    max-width: calc((73 / 500) * 100vw);
+                }
+            }
+
+            .welcome,
+            .date {
+                font-size: calc((15 / 500) * 100vw);
+            }
+
+            .couple-name {
+                font-size: calc((32 / 500) * 100vw);
+            }
+        }
+    }
+}

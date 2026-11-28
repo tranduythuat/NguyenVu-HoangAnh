@@ -1,0 +1,122 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.end {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 500 / 780;
+        width: 100%;
+        background: url('../../assets/images/ourstory_bg.png') no-repeat center / 95%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 5%;
+        perspective: 1000px;
+
+        .title {
+            font-family: $font-UVNBucThu;
+            font-size: 40px;
+            line-height: .9;
+            margin-top: 16%;
+        }
+
+        .logo {
+            margin-top: 4%;
+            margin-bottom: 2%;
+
+            img {
+                max-width: 65px;
+            }
+        }
+
+        .couple-img {
+            aspect-ratio: 279 / 130;
+            width: 60%;
+            background: url('../../assets/images/couple/end.jpg') no-repeat 50% 66% / cover;
+        }
+
+        .text-block {
+            max-width: 338px;
+            width: 100%;
+            @include flex-center;
+            flex-direction: column;
+            padding: 5% 2% 0;
+
+            p {
+                line-height: 2;
+                margin-bottom: 5%;
+                text-align: justify;
+                text-align-last: center;
+                font-size: 9.3px;
+            }
+
+            .quote {
+                margin-bottom: 5%;
+
+                img {
+                    max-width: 26px;
+                }
+
+                &.quote-2 {
+                    transform: rotate(180deg);
+                }
+            }
+        }
+
+        @media (max-width: 500px) {
+            .title {
+                font-size: calc((40 / 500) * 100vw);
+            }
+
+            .logo {
+                img {
+                    max-width: calc((65 / 500) * 100vw);
+                }
+            }
+
+            .text-block {
+                max-width: calc((338 / 500) * 100vw);
+
+                p {
+                    font-size: calc((9.3 / 500) * 100vw);
+                }
+
+                .quote {
+                    img {
+                        max-width: calc((26 / 500) * 100vw);
+                    }
+                }
+            }
+        }
+    }
+}
+
+.contact {
+    .content {
+        padding: 10% 0;
+
+        p {
+            font-family: $font-MontserratItalic;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .thank {
+            font-size: 22px;
+            font-family: $font-PinyonScriptRegular;
+            margin-bottom: 10%;
+        }
+
+        @media (max-width: 500px) {
+            p {
+                font-size: calc((12 / 500) * 100vw);
+            }
+
+            .thank {
+                font-size: calc((22 / 500) * 100vw);
+            }
+        }
+    }
+}

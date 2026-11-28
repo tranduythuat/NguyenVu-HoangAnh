@@ -1,0 +1,1371 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "SVN-GothamBold";
+  src: url("../../assets/fonts/SVN-GothamBold.woff2") format("woff2"), url("../../assets/fonts/SVN-GothamBold.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "SVN-GothamLight";
+  src: url("../../assets/fonts/SVN-Gotham Light.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Qerginas";
+  src: url("../../assets/fonts/1FTV-VIP-Qerginas-Frenchstyle-Serif.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "SVN-GothamBook";
+  src: url("../../assets/fonts/SVN-GothamBook.woff2") format("woff2"), url("../../assets/fonts/SVN-GothamBook.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Lora";
+  src: url("../../assets/fonts/Lora-Regular.woff2") format("woff2"), url("../../assets/fonts/Lora-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "PinyonScript-Regular";
+  src: url("../../assets/fonts/PinyonScript-Regular.woff2") format("woff2"), url("../../assets/fonts/PinyonScript-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "UVNBucThu";
+  src: url("../../assets/fonts/UVN Buc Thu.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "MontserratRegular";
+  src: url("../../assets/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "MontserratBold";
+  src: url("../../assets/fonts/Montserrat-Bold.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "MontserratItalic";
+  src: url("../../assets/fonts/Montserrat-Italic.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "QerginasFrenchstyle";
+  src: url("../../assets/fonts/1FTV-VIP-Qerginas-Frenchstyle-Serif.otf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(255, 255, 255);
+  font-size: 12px;
+  margin: 0;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+
+body.page-locked {
+  overflow: hidden;
+  touch-action: none;
+}
+
+img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+}
+
+section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  scroll-margin-top: 100px;
+}
+
+.container {
+  max-width: 500px;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.281);
+  color: rgb(255, 255, 255);
+  font-family: "MontserratBold", sans-serif;
+  font-size: 9.11px;
+  display: none;
+  opacity: 0;
+}
+.container .base-background {
+  background: url("../../assets/images/base_bg.jpg") no-repeat top/100%;
+}
+
+/* music */
+.music-box {
+  display: flex;
+  position: fixed;
+  bottom: 10px;
+  right: 1%;
+  cursor: pointer;
+  z-index: 9999;
+}
+.music-box .label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  transform-origin: right center;
+  position: absolute;
+  right: 39%;
+  max-width: 300px;
+  width: 190%;
+  height: 100%;
+  overflow: hidden;
+}
+.music-box .label .musicLabel {
+  width: 100%;
+  text-align: left;
+  font-size: 12px;
+  background-color: #8db6be;
+  color: #fff;
+  padding: 3% 12%;
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border: 1px solid rgba(48, 44, 42, 0.124);
+  opacity: 0.9;
+}
+.music-box .player {
+  max-width: 55px;
+  width: 105%;
+  aspect-ratio: 1;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.player #iconSvg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 500px) {
+  .container {
+    font-size: 1.822vw;
+  }
+  .music-box {
+    bottom: 2vw;
+  }
+  .music-box .label {
+    max-width: 60vw;
+  }
+  .music-box .label .musicLabel {
+    font-size: 2.4vw;
+  }
+  .music-box .player {
+    max-width: 11vw;
+  }
+}
+.spin {
+  animation: spin 4s linear infinite;
+}
+
+/* Định nghĩa hoạt ảnh xoay */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+div:where(.swal2-container) img:where(.swal2-image) {
+  margin: 3em auto 1em !important;
+}
+
+.image-wrapper {
+  perspective: 1000px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px 0;
+}
+.image-wrapper img {
+  width: 320px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+[data-animate=flip], [data-animate=flip-yoyo] {
+  transform-origin: left center;
+  transform: rotateY(-120deg) scale(0.9);
+  opacity: 0;
+  filter: brightness(0.6);
+  backface-visibility: hidden;
+  transition: none;
+}
+
+[data-animate=flip].active, [data-animate=flip-yoyo].active {
+  opacity: 1;
+  transform: rotateY(0deg);
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  top: 100px;
+  border-radius: 12px;
+}
+
+.red {
+  background: #e74c3c;
+}
+
+.blue {
+  background: #3498db;
+}
+
+.green {
+  background: #2ecc71;
+}
+
+.shake-text {
+  animation: shakeWithPause 3s ease-in-out infinite;
+}
+
+@keyframes shakeWithPause {
+  /* Rung lắc nhẹ - kéo dài hơn */
+  0%, 100% {
+    transform: translateX(0);
+  }
+  3% {
+    transform: translateX(-3px) rotate(-1deg);
+  }
+  6% {
+    transform: translateX(3px) rotate(1deg);
+  }
+  9% {
+    transform: translateX(-3px) rotate(-1deg);
+  }
+  12% {
+    transform: translateX(3px) rotate(1deg);
+  }
+  15% {
+    transform: translateX(-3px) rotate(-1deg);
+  }
+  18% {
+    transform: translateX(3px) rotate(1deg);
+  }
+  21% {
+    transform: translateX(-2px) rotate(-0.5deg);
+  }
+  24% {
+    transform: translateX(2px) rotate(0.5deg);
+  }
+  27% {
+    transform: translateX(-2px) rotate(-0.5deg);
+  }
+  30% {
+    transform: translateX(2px) rotate(0.5deg);
+  }
+  33% {
+    transform: translateX(-1px) rotate(-0.3deg);
+  }
+  36% {
+    transform: translateX(1px) rotate(0.3deg);
+  }
+  39% {
+    transform: translateX(-1px) rotate(-0.3deg);
+  }
+  42% {
+    transform: translateX(0) rotate(0deg);
+  }
+  /* Nghỉ một đoạn */
+  42%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+}
+.letter-section {
+  width: 100%;
+  max-width: 500px;
+}
+.letter-section .content {
+  width: 100%;
+  aspect-ratio: 1080/1920;
+  background: url("../../assets/images/letter.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: #c9818e;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.439);
+  position: relative;
+  cursor: pointer;
+  perspective: 1000px;
+}
+.letter-section .content img {
+  position: absolute;
+  width: 100%;
+}
+.letter-section .content img.left {
+  max-width: 250px;
+  top: 0;
+  left: 0;
+}
+.letter-section .content img.right {
+  max-width: 250px;
+  top: 0;
+  right: 0;
+}
+.letter-section .content img.wax {
+  max-width: 100%;
+  top: 45%;
+}
+.letter-section .content img.click {
+  max-width: 35px;
+  top: 78%;
+  left: 54%;
+}
+.letter-section .content .text-open {
+  position: absolute;
+  top: 57%;
+  left: 44%;
+  color: white;
+  font-size: 14px;
+}
+.letter-section .content .group-name {
+  width: 100%;
+  top: 2%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #73342a;
+}
+.letter-section .content .group-name .invite-text {
+  font-size: 12px;
+  font-family: "SVN-GothamBook", sans-serif;
+  text-transform: uppercase;
+  margin-bottom: 3%;
+  text-align: center;
+}
+@media (max-width: 500px) {
+  .letter-section .content img.left {
+    max-width: 50vw;
+  }
+  .letter-section .content img.right {
+    max-width: 50vw;
+  }
+  .letter-section .content .text-open {
+    font-size: 2.8vw;
+  }
+  .letter-section .content .group-name .invite-text {
+    font-size: 2.4vw;
+  }
+  .letter-section .content .group-name .guest-name {
+    font-size: 6.4vw;
+  }
+}
+
+.hand-icon {
+  display: inline-block;
+  transform-origin: center bottom;
+  animation: handBounce 1.8s infinite;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2026-8-25 23:21:19
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+/**
+ * ----------------------------------------
+ * animation jello-horizontal
+ * ----------------------------------------
+ */
+@keyframes handBounce {
+  /* Trạng thái nghỉ */
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  /* Bay lên + zoom to */
+  18% {
+    transform: translateY(-8px) scale(1.1);
+  }
+  /* Rơi xuống + thu nhỏ */
+  35% {
+    transform: translateY(5px) scale(0.95);
+  }
+  /* Nảy lên */
+  48% {
+    transform: translateY(-6px) scale(1.06);
+  }
+  /* Nảy xuống */
+  60% {
+    transform: translateY(2px) scale(0.98);
+  }
+  /* Nảy nhẹ lần cuối */
+  70% {
+    transform: translateY(-2px) scale(1.02);
+  }
+  /* Nghỉ */
+  80%, 100% {
+    transform: translateY(0) scale(1);
+  }
+}
+.hero {
+  width: 100%;
+}
+.hero .content {
+  aspect-ratio: 800/1200;
+  width: 100%;
+  background: linear-gradient(to bottom, black, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0)), url("../../assets/images/couple/hero.jpg") no-repeat 27% 100%/130%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  padding-top: 15%;
+}
+.hero .content .divider {
+  margin-bottom: 2%;
+}
+.hero .content .divider img {
+  max-width: 73px;
+}
+.hero .content .welcome,
+.hero .content .date {
+  font-size: 15px;
+  text-transform: uppercase;
+  font-family: "Lora", sans-serif;
+  font-weight: 300;
+}
+.hero .content .couple-name {
+  font-family: "QerginasFrenchstyle", sans-serif;
+  font-size: 32px;
+  line-height: 1.5;
+}
+@media (max-width: 500px) {
+  .hero .content .divider img {
+    max-width: 14.6vw;
+  }
+  .hero .content .welcome,
+  .hero .content .date {
+    font-size: 3vw;
+  }
+  .hero .content .couple-name {
+    font-size: 6.4vw;
+  }
+}
+
+.invite {
+  width: 100%;
+}
+.invite .content {
+  aspect-ratio: 494/1450;
+  background: url("../../assets/images/invite_bg.png") no-repeat center/94%;
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  align-items: center;
+  padding: 5% 0;
+}
+.invite .content .logo {
+  margin-top: 16%;
+  margin-bottom: 3%;
+}
+.invite .content .logo img {
+  max-width: 53px;
+}
+.invite .content .parent-info {
+  text-transform: uppercase;
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 10px;
+  line-height: 1.8;
+  margin-top: 5%;
+}
+.invite .content .invite-giatien {
+  margin-top: 8%;
+}
+.invite .content .invite-giatien .label {
+  font-family: "MontserratBold", sans-serif;
+  font-size: 10.5px;
+  text-transform: uppercase;
+}
+.invite .content .invite-giatien .time {
+  font-family: "Lora", sans-serif;
+  font-size: 32px;
+}
+.invite .content .invite-text {
+  margin-top: 5%;
+}
+.invite .content .invite-text .text {
+  font-family: "MontserratRegular", sans-serif;
+  font-size: 12.5px;
+  line-height: 2;
+  text-transform: uppercase;
+  margin-bottom: 15%;
+}
+.invite .content .invite-text .couple-name {
+  font-family: "QerginasFrenchstyle", sans-serif;
+  font-size: 42px;
+  line-height: 1.3;
+  margin-top: 8%;
+  margin-bottom: 5%;
+}
+.invite .content .invite-text .couple-name .character {
+  font-size: 30px;
+}
+.invite .content .couple-img {
+  margin-top: 8%;
+}
+.invite .content .couple-img img {
+  max-width: 238px;
+}
+.invite .content .time-block {
+  width: 100%;
+  font-family: "MontserratRegular", sans-serif;
+  margin-top: 10%;
+}
+.invite .content .time-block .label {
+  font-size: 15px;
+  margin-bottom: 4%;
+}
+.invite .content .time-block .days-of-week {
+  font-size: 20px;
+}
+.invite .content .time-block .grid {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5%;
+}
+.invite .content .time-block .grid .month,
+.invite .content .time-block .grid .year {
+  font-size: 20px;
+  width: 22%;
+  text-align: center;
+  border-bottom: 2px solid rgb(255, 255, 255);
+  border-top: 2px solid rgb(255, 255, 255);
+  padding: 1.6% 0;
+}
+.invite .content .time-block .grid .date {
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.invite .content .time-block .lunar-year {
+  font-size: 10.5px;
+  font-family: "MontserratItalic", sans-serif;
+  text-transform: uppercase;
+}
+.invite .content .divider {
+  margin: 10%;
+}
+.invite .content .divider img {
+  max-width: 76px;
+}
+.invite .content .location-block {
+  font-family: "MontserratBold", sans-serif;
+  margin-top: 15%;
+}
+.invite .content .location-block .label {
+  text-transform: uppercase;
+  font-size: 12px;
+  margin-bottom: 5%;
+}
+.invite .content .location-block .name {
+  font-family: "QerginasFrenchstyle", sans-serif;
+  font-size: 40px;
+  margin-bottom: 3%;
+}
+.invite .content .location-block .address {
+  font-size: 14px;
+  font-family: "MontserratRegular", sans-serif;
+}
+.invite .content .btn-wrap {
+  margin-top: 4%;
+}
+.invite .content .btn-wrap .map-btn {
+  display: block;
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+  font-size: 13.3px;
+  font-family: "MontserratRegular", sans-serif;
+  width: 236px;
+  padding: 1% 0 2%;
+  background-color: transparent;
+  border-radius: 15px;
+  border: 2px solid rgb(255, 255, 255);
+  text-transform: uppercase;
+}
+.invite .content.nha-trai-21-9 .logo {
+  margin-top: 20%;
+  margin-bottom: 5%;
+}
+.invite .content.nha-trai-21-9 .invite-text {
+  margin-top: 8%;
+}
+.invite .content.nha-trai-21-9 .invite-text .couple-name {
+  margin-top: 8%;
+  margin-bottom: 5%;
+}
+@media (max-width: 500px) {
+  .invite .content .logo img {
+    max-width: 10.6vw;
+  }
+  .invite .content .parent-info {
+    font-size: 2vw;
+  }
+  .invite .content .invite-giatien .label {
+    font-size: 2.1vw;
+  }
+  .invite .content .invite-giatien .time {
+    font-size: 6.4vw;
+  }
+  .invite .content .invite-text .text {
+    font-size: 2.5vw;
+  }
+  .invite .content .invite-text .couple-name {
+    font-size: 8.4vw;
+  }
+  .invite .content .invite-text .couple-name .character {
+    font-size: 6vw;
+  }
+  .invite .content .couple-img img {
+    max-width: 47.6vw;
+  }
+  .invite .content .time-block .label {
+    font-size: 3vw;
+  }
+  .invite .content .time-block .days-of-week {
+    font-size: 4vw;
+  }
+  .invite .content .time-block .grid .month,
+  .invite .content .time-block .grid .year {
+    font-size: 4vw;
+  }
+  .invite .content .time-block .grid .date {
+    font-size: 12vw;
+  }
+  .invite .content .time-block .lunar-year {
+    font-size: 2.1vw;
+  }
+  .invite .content .divider img {
+    max-width: 15.2vw;
+  }
+  .invite .content .location-block .label {
+    font-size: 2.4vw;
+  }
+  .invite .content .location-block .name {
+    font-size: 8vw;
+  }
+  .invite .content .location-block .address {
+    font-size: 2.8vw;
+  }
+  .invite .content .btn-wrap .map-btn {
+    font-size: 2.66vw;
+    width: 47.2vw;
+    border-radius: 3vw;
+    border: 0.4vw solid rgb(255, 255, 255);
+  }
+}
+
+.timeline {
+  width: 100%;
+}
+.timeline .content {
+  aspect-ratio: 500/700;
+  width: 100%;
+  height: 740px;
+  display: flex;
+  justify-content: start;
+  flex-direction: column;
+  align-items: center;
+}
+.timeline .content .title {
+  font-size: 64px;
+  font-family: "UVNBucThu", sans-serif;
+  margin-top: 36%;
+}
+.timeline .content .timeline-items {
+  width: 100%;
+  height: 100%;
+  padding-top: 10%;
+}
+.timeline .content .timeline-items .timeline-tree {
+  position: absolute;
+  left: 50%;
+  max-width: 32px;
+}
+.timeline .content .timeline-items .tl-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 5%;
+}
+.timeline .content .timeline-items .tl-item .icon {
+  margin-bottom: 1%;
+}
+.timeline .content .timeline-items .tl-item .icon img {
+  max-width: 48px;
+}
+.timeline .content .timeline-items .tl-item .text-box p {
+  margin-bottom: 5%;
+  font-size: 14px;
+}
+@media (max-width: 500px) {
+  .timeline .content {
+    height: 148vw;
+  }
+  .timeline .content .title {
+    font-size: 12.8vw;
+  }
+  .timeline .content .timeline-items .timeline-tree {
+    max-width: 6.4vw;
+  }
+  .timeline .content .timeline-items .tl-item .icon img {
+    max-width: 9.6vw;
+  }
+  .timeline .content .timeline-items .tl-item .text-box p {
+    font-size: 2.8vw;
+  }
+}
+
+.gallery {
+  width: 100%;
+}
+.gallery .content {
+  width: 90%;
+  padding-top: 10%;
+}
+.gallery .content .box-img {
+  width: 100%;
+  height: 100%;
+}
+.gallery .content .row:nth-child(1) {
+  width: 100%;
+  aspect-ratio: 424/210;
+  margin-bottom: 2%;
+}
+.gallery .content .row:nth-child(1) .box-img {
+  background: url("../../assets/images/gallery/1.jpg") no-repeat 20% 86%/106%;
+}
+.gallery .content .row:nth-child(2) {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.gallery .content .row:nth-child(2) .column {
+  width: 49%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(1) .row-child:nth-child(1) {
+  width: 100%;
+  aspect-ratio: 221/214;
+  margin-bottom: 3%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(1) .row-child:nth-child(1) .box-img {
+  background: url("../../assets/images/gallery/2.jpg") no-repeat 50% 90%/100%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(1) .row-child:nth-child(2) {
+  aspect-ratio: 221/285;
+  width: 100%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(1) .row-child:nth-child(2) .box-img {
+  background: url("../../assets/images/gallery/3.jpg") no-repeat 0% 100%/120%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(2) .row-child:nth-child(1) {
+  width: 100%;
+  aspect-ratio: 221/285;
+  margin-bottom: 3%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(2) .row-child:nth-child(1) .box-img {
+  background: url("../../assets/images/gallery/4.jpg") no-repeat 38% 78%/127%;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(2) .row-child:nth-child(2) {
+  width: 100%;
+  aspect-ratio: 221/214;
+}
+.gallery .content .row:nth-child(2) .column:nth-child(2) .row-child:nth-child(2) .box-img {
+  background: url("../../assets/images/gallery/5.jpg") no-repeat 0% 94%/105%;
+}
+.gallery .content.nha-trai-21-9 {
+  padding-top: 1%;
+}
+.dresscode {
+  width: 100%;
+}
+.dresscode .content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 8% 0;
+}
+.dresscode .content .divider img {
+  max-width: 76px;
+}
+.dresscode .content .title {
+  font-family: "PinyonScript-Regular", sans-serif;
+  font-size: 40px;
+  margin: 5% 0 3%;
+}
+.dresscode .content .subtext {
+  line-height: 2;
+  margin-bottom: 8%;
+  font-size: 9.11px;
+  font-family: "MontserratRegular", sans-serif;
+}
+.dresscode .content .subtext .bold {
+  font-family: "SVN-gothamBold", sans-serif;
+}
+.dresscode .content .grid {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 6%;
+}
+.dresscode .content .grid .item .icon {
+  margin-bottom: 10%;
+}
+.dresscode .content .grid .item .icon img {
+  max-width: 43px;
+}
+.dresscode .content .grid .item .label {
+  font-size: 9.11px;
+  text-transform: uppercase;
+}
+.dresscode .content .divider-01 {
+  margin-top: 10%;
+}
+.dresscode .content .divider-01 img {
+  max-width: 174px;
+}
+@media (max-width: 500px) {
+  .dresscode .content .divider img {
+    max-width: 15.2vw;
+  }
+  .dresscode .content .title {
+    font-size: 7.2vw;
+  }
+  .dresscode .content .subtext {
+    font-size: 1.822vw;
+  }
+  .dresscode .content .grid .item .icon img {
+    max-width: 8.6vw;
+  }
+  .dresscode .content .grid .item .label {
+    font-size: 1.822vw;
+  }
+  .dresscode .content .divider-01 img {
+    max-width: 34.8vw;
+  }
+}
+
+.our-story {
+  width: 100%;
+}
+.our-story .content {
+  aspect-ratio: 500/820;
+  width: 100%;
+  background: url("../../assets/images/ourstory_bg.png") no-repeat center/95%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 18%;
+}
+.our-story .content .logo {
+  margin-top: 10%;
+}
+.our-story .content .logo img {
+  max-width: 52px;
+}
+.our-story .content .title {
+  font-size: 15px;
+  margin: 3% 0 1%;
+  color: #918e5b;
+}
+.our-story .content .couple-name {
+  font-family: "QerginasFrenchstyle", sans-serif;
+  font-size: 46px;
+  margin-bottom: 5%;
+}
+.our-story .content .subtext {
+  font-size: 13px;
+  margin: 5% 0;
+}
+.our-story .content .gallery {
+  width: 66%;
+}
+.our-story .content .gallery .box-img {
+  width: 100%;
+  height: 100%;
+}
+.our-story .content .gallery .row:nth-child(1) {
+  width: 100%;
+  aspect-ratio: 312/150;
+  margin-bottom: 2%;
+}
+.our-story .content .gallery .row:nth-child(1) .box-img {
+  background: url("../../assets/images/our_story/1.jpg") no-repeat 50% 70%/100%;
+}
+.our-story .content .gallery .row:nth-child(2) {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.our-story .content .gallery .row:nth-child(2) .column {
+  aspect-ratio: 151/114;
+  width: 49%;
+}
+.our-story .content .gallery .row:nth-child(2) .column:nth-child(1) .box-img {
+  background: url("../../assets/images/our_story/2.jpg") no-repeat 50% 67%/100%;
+}
+.our-story .content .gallery .row:nth-child(2) .column:nth-child(2) .box-img {
+  background: url("../../assets/images/our_story/3.jpg") no-repeat 23% 88%/155%;
+}
+.our-story .content .text {
+  padding: 0 8%;
+  text-align: justify;
+  text-align-last: center;
+  margin-top: 8%;
+}
+.our-story .content .text p {
+  font-size: 10.6px;
+  line-height: 1.5;
+  margin-bottom: 5%;
+}
+@media (max-width: 500px) {
+  .our-story .content .logo img {
+    max-width: 10.4vw;
+  }
+  .our-story .content .title {
+    font-size: 3vw;
+  }
+  .our-story .content .couple-name {
+    font-size: 9.2vw;
+  }
+  .our-story .content .subtext {
+    font-size: 2.6vw;
+  }
+  .our-story .content .text p {
+    font-size: 2.12vw;
+  }
+}
+
+.album {
+  width: 100%;
+}
+.album .content {
+  width: 100%;
+}
+.album .content h2 {
+  font-family: "UVNBucThu", sans-serif;
+  font-size: 61px;
+  font-weight: 300;
+  margin: 2% 0 2%;
+}
+.album .content .swiper {
+  width: 100%;
+  margin: 0 auto;
+}
+.album .content .main-swiper {
+  aspect-ratio: 1/1.5;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.album .content .main-swiper .swiper-button-next,
+.album .content .main-swiper .swiper-button-prev {
+  color: rgb(255, 255, 255);
+}
+.album .content .main-swiper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.album .content .thumb-swiper {
+  box-sizing: border-box;
+  padding: 0;
+}
+.album .content .thumb-swiper .swiper-slide {
+  aspect-ratio: 1;
+  opacity: 0.7;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  border-radius: 5px;
+}
+.album .content .thumb-swiper .swiper-slide-thumb-active {
+  opacity: 1;
+  border-radius: 10px;
+  border: 2px solid rgb(255, 255, 255);
+}
+.album .content .thumb-swiper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+@media (max-width: 500px) {
+  .album .content h2 {
+    font-size: 12.2vw;
+  }
+  .album .content .swiper .swiper-button-next:after,
+  .album .content .swiper .swiper-button-prev:after {
+    font-size: 8.8vw;
+  }
+  .album .content .swiper .swiper-pagination-bullet {
+    width: 3.2vw;
+    height: 3.2vw;
+  }
+  .album .content .swiper .main-swiper {
+    border-radius: 2vw;
+  }
+  .album .content .swiper .thumb-swiper .swiper-slide {
+    border-radius: 1vw;
+  }
+  .album .content .swiper .thumb-swiper .swiper-slide-thumb-active {
+    border-radius: 1vw;
+    border: 0.2vw solid rgb(255, 255, 255);
+  }
+  .album .content .swiper .thumb-swiper img {
+    border-radius: 2vw;
+  }
+}
+
+.swiper {
+  margin: 0 auto;
+  padding: 2% 0 0% !important;
+}
+
+.rsvp {
+  width: 100%;
+}
+.rsvp .content {
+  width: 100%;
+  font-family: "SVN-GothamBook", sans-serif;
+  position: relative;
+  padding: 5% 0 10%;
+}
+.rsvp .content .header {
+  padding: 5% 10% 0%;
+}
+.rsvp .content .header .title {
+  font-size: 51px;
+  font-weight: 300;
+  font-family: "UVNBucThu", sans-serif;
+  margin-bottom: 5%;
+}
+.rsvp .content .header .subtext {
+  line-height: 1.3;
+  text-align: justify;
+  text-align-last: center;
+  font-family: "Lora", sans-serif;
+  font-size: 12px;
+}
+.rsvp .content .header .subtext .bold {
+  font-family: "SVN-gothamBold", sans-serif;
+}
+.rsvp .content .header hr {
+  border-top: 1px dashed rgb(255, 255, 255);
+  border-bottom: 1px dashed rgb(255, 255, 255);
+  margin: 8% 0;
+}
+.rsvp .content .rsvp-form {
+  display: block;
+  padding: 0% 10%;
+}
+.rsvp .content .rsvp-form .button-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6%;
+}
+.rsvp .content .rsvp-form .button-group .radio-wrapper {
+  position: relative;
+}
+.rsvp .content .rsvp-form .button-group .radio-wrapper input[type=radio] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+.rsvp .content .rsvp-form .button-group .radio-label {
+  display: block;
+  border-radius: 8px;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(255, 255, 255);
+  aspect-ratio: 192/35;
+  color: rgb(255, 255, 255);
+}
+.rsvp .content .rsvp-form .button-group .radio-label:hover {
+  background: rgb(255, 255, 255);
+  color: #5a0e10;
+}
+.rsvp .content .rsvp-form .button-group .radio-wrapper input[type=radio]:checked + .radio-label {
+  background: rgb(255, 255, 255);
+  color: #5a0e10;
+}
+.rsvp .content .rsvp-form .form-group {
+  margin-bottom: 3%;
+}
+.rsvp .content .rsvp-form .form-group input[type=text],
+.rsvp .content .rsvp-form .form-group input[type=number],
+.rsvp .content .rsvp-form .form-group textarea {
+  font-family: "SVN-GothamBook", sans-serif;
+  width: 100%;
+  padding: 2%;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 11px;
+  color: rgb(255, 255, 255);
+  outline: none;
+  border: 1px solid rgb(255, 255, 255);
+  transition: border-color 0.3s ease;
+}
+.rsvp .content .rsvp-form .form-group input[type=text]:focus,
+.rsvp .content .rsvp-form .form-group input[type=number]:focus,
+.rsvp .content .rsvp-form .form-group textarea:focus {
+  outline: none;
+}
+.rsvp .content .rsvp-form .form-group textarea {
+  aspect-ratio: 500/100;
+  resize: vertical;
+  font-family: inherit;
+}
+.rsvp .content .rsvp-form .form-group input::placeholder,
+.rsvp .content .rsvp-form .form-group textarea::placeholder {
+  white-space: pre-line;
+  color: rgb(255, 255, 255);
+  /* Cho phép hiển thị xuống dòng trong placeholder */
+}
+.rsvp .content .rsvp-form .form-group.guest-number {
+  display: flex;
+  justify-content: space-between;
+}
+.rsvp .content .rsvp-form .form-group.dietary {
+  margin: 8% 0 10%;
+}
+.rsvp .content .rsvp-form .form-group.dietary p {
+  margin-bottom: 3%;
+}
+.rsvp .content .rsvp-form .form-group.dietary p.subtitle {
+  margin-bottom: 3%;
+}
+.rsvp .content .rsvp-form .form-group.other {
+  margin-bottom: 8%;
+}
+.rsvp .content .rsvp-form .form-group.guest-info {
+  margin-bottom: 2%;
+}
+.rsvp .content .rsvp-form .form-group.guest-info .dietary-label {
+  margin-bottom: 2%;
+}
+.rsvp .content .rsvp-form .form-group.guest-info .subtitle {
+  margin-bottom: 3%;
+}
+.rsvp .content .rsvp-form .message {
+  text-align: center;
+  margin: 10% 0 4%;
+}
+.rsvp .content .rsvp-form .message p {
+  margin-bottom: 2%;
+}
+.rsvp .content .rsvp-form .submit-btn {
+  width: 35%;
+  padding: 2% 0;
+  background: rgb(255, 255, 255);
+  color: #5a0e10;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 11px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background 0.3s ease;
+  margin-top: 5%;
+  border: 1px solid rgb(255, 255, 255);
+}
+.rsvp .content .rsvp-form .submit-btn:hover {
+  background: rgb(96, 5, 5);
+  border: 1px solid rgb(255, 255, 255);
+  color: rgb(255, 255, 255);
+}
+.rsvp .content .rsvp-form .submit-btn:active {
+  transform: scale(0.98);
+}
+.rsvp label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "SVN-GothamBook", sans-serif;
+  margin-bottom: 2%;
+  text-transform: uppercase;
+  font-size: 9.11px;
+}
+@media (max-width: 500px) {
+  .rsvp .content .header .title {
+    font-size: 10.2vw;
+  }
+  .rsvp .content .header .subtext {
+    font-size: 2.4vw;
+  }
+  .rsvp .content .rsvp-form .button-group .radio-label {
+    border-radius: 1.6vw;
+  }
+  .rsvp .content .rsvp-form .form-group input[type=text],
+  .rsvp .content .rsvp-form .form-group input[type=number],
+  .rsvp .content .rsvp-form .form-group textarea {
+    font-size: 2.2vw;
+    border-radius: 1.6vw;
+  }
+  .rsvp .content .rsvp-form .form-group textarea {
+    /* keep aspect-ratio unchanged */
+  }
+  .rsvp .content .rsvp-form .submit-btn {
+    font-size: 2.2vw;
+    border-radius: 1.6vw;
+    letter-spacing: 0.2vw;
+  }
+  .rsvp label {
+    font-size: 1.822vw;
+  }
+}
+
+.end {
+  width: 100%;
+}
+.end .content {
+  aspect-ratio: 500/780;
+  width: 100%;
+  background: url("../../assets/images/ourstory_bg.png") no-repeat center/95%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 5%;
+  perspective: 1000px;
+}
+.end .content .title {
+  font-family: "UVNBucThu", sans-serif;
+  font-size: 40px;
+  line-height: 0.9;
+  margin-top: 16%;
+}
+.end .content .logo {
+  margin-top: 4%;
+  margin-bottom: 2%;
+}
+.end .content .logo img {
+  max-width: 65px;
+}
+.end .content .couple-img {
+  aspect-ratio: 279/130;
+  width: 60%;
+  background: url("../../assets/images/couple/end.jpg") no-repeat 50% 66%/cover;
+}
+.end .content .text-block {
+  max-width: 338px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 5% 2% 0;
+}
+.end .content .text-block p {
+  line-height: 2;
+  margin-bottom: 5%;
+  text-align: justify;
+  text-align-last: center;
+  font-size: 9.3px;
+}
+.end .content .text-block .quote {
+  margin-bottom: 5%;
+}
+.end .content .text-block .quote img {
+  max-width: 26px;
+}
+.end .content .text-block .quote.quote-2 {
+  transform: rotate(180deg);
+}
+@media (max-width: 500px) {
+  .end .content .title {
+    font-size: 8vw;
+  }
+  .end .content .logo img {
+    max-width: 13vw;
+  }
+  .end .content .text-block {
+    max-width: 67.6vw;
+  }
+  .end .content .text-block p {
+    font-size: 1.86vw;
+  }
+  .end .content .text-block .quote img {
+    max-width: 5.2vw;
+  }
+}
+
+.contact .content {
+  padding: 10% 0;
+}
+.contact .content p {
+  font-family: "MontserratItalic", sans-serif;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.contact .content .thank {
+  font-size: 22px;
+  font-family: "PinyonScript-Regular", sans-serif;
+  margin-bottom: 10%;
+}
+@media (max-width: 500px) {
+  .contact .content p {
+    font-size: 2.4vw;
+  }
+  .contact .content .thank {
+    font-size: 4.4vw;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */

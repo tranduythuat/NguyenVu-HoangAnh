@@ -1,0 +1,124 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.our-story {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 500 / 820;
+        width: 100%;
+        background: url('../../assets/images/ourstory_bg.png') no-repeat center / 95%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        flex-direction: column;
+        padding-top: 18%;
+
+        .logo {
+            margin-top: 10%;
+
+            img {
+                max-width: 52px;
+            }
+        }
+
+        .title {
+            font-size: 15px;
+            margin: 3% 0 1%;
+            color: $title-color;
+        }
+
+        .couple-name {
+            font-family: $font-QerginasFrenchstyle;
+            font-size: 46px;
+            margin-bottom: 5%;
+        }
+
+        .subtext {
+            font-size: 13px;
+            margin: 5% 0;
+        }
+
+        .gallery {
+            width: 66%;
+
+            .box-img {
+                width: 100%;
+                height: 100%;
+            }
+
+            .row:nth-child(1) {
+                width: 100%;
+                aspect-ratio: 312 / 150;
+                margin-bottom: 2%;
+
+                .box-img {
+                    background: url('../../assets/images/our_story/1.jpg') no-repeat 50% 70% / 100%;
+                }
+            }
+
+            .row:nth-child(2) {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+
+                .column {
+                    aspect-ratio: 151 / 114;
+                    width: 49%;
+                }
+
+                .column:nth-child(1) {
+                    .box-img {
+                        background: url('../../assets/images/our_story/2.jpg') no-repeat 50% 67% / 100%;
+                    }
+                }
+
+                .column:nth-child(2) {
+                    .box-img {
+                        background: url('../../assets/images/our_story/3.jpg') no-repeat 23% 88% / 155%;
+                    }
+                }
+            }
+        }
+
+        .text {
+            padding: 0 8%;
+            text-align: justify;
+            text-align-last: center;
+            margin-top: 8%;
+
+            p {
+                font-size: 10.6px;
+                line-height: 1.5;
+                margin-bottom: 5%;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .logo {
+                img {
+                    max-width: calc((52 / 500) * 100vw);
+                }
+            }
+
+            .title {
+                font-size: calc((15 / 500) * 100vw);
+            }
+
+            .couple-name {
+                font-size: calc((46 / 500) * 100vw);
+            }
+
+            .subtext {
+                font-size: calc((13 / 500) * 100vw);
+            }
+
+            .text {
+                p {
+                    font-size: calc((10.6 / 500) * 100vw);
+                }
+            }
+        }
+    }
+
+}
