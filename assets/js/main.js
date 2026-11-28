@@ -147,10 +147,10 @@
       },
     });
 
-    tl.from(".first", { x: -100, opacity: 0, duration: 0.8 })
-      .from(".second", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
-      .from(".third", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
-      .from(".four", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
+    tl.from(".color1", { x: -100, opacity: 0, duration: 0.8 })
+      .from(".color2", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
+      .from(".color3", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
+      .from(".color4", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
   }
 
   function initPage() {
