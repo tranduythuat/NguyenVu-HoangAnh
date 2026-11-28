@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nguyên Vũ & Hoàng Anh</title>
+
+  <meta property="og:image" content="" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="400" />
+  <meta property="og:url" content="">
+
+  <meta property="og:title" content="Nguyên Vũ & Hoàng Anh" />
+  <meta property="og:description" content="27.02.2027" />
+  <meta property="og:type" content="website" />
+
+
+  <link rel="stylesheet" href="dist/css/main.css" />
+  <link rel="stylesheet" href="assets/css/lang.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
+    type="text/css" />
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</head>
+
+<body>
+  <div class="letter-section">
+    <div class="content" id="open-card">
+      <!-- <img src="assets/images/left.jpg" class="left" alt="">
+      <img src="assets/images/right.jpg" class="right" alt=""> -->
+      <!-- <img src="assets/images/wax.png" class="wax" alt=""> -->
+      <img src="assets/images/hand_click.png" class="click hand-icon" alt="">
+      <!-- <div class="text-open">Chạm để mở</div> -->
+      <!-- <div class="group-name">
+        <div class="invite-text">
+          Trân trọng kính mời
+        </div>
+        <div class="guest-name">
+
+        </div>
+      </div> -->
+    </div>
+  </div>
+  <!-- Small switcher to change language any time -->
+  <div class="top-actions">
+    <button type="button" id="langSwitcher" class="lang-switcher" aria-label="Switch language"></button>
+  </div>
+  <div class="container">
+    <!-- HERO / COVER -->
+    <section class="hero">
+      <div class="content" data-animate="fade-in">
+        <div class="divider">
+          <img src="assets/images/divider_00.png" alt="">
+        </div>
+        <div class="welcome" data-i18n="hero.welcome">WELCOME TO OUR WEDDING</div>
+        <div class="couple-name" data-i18n="hero.coupleName">Hoàng Anh & Nguyên Vũ</div>
+        <div class="date">27.02.2027</div>
+      </div>
+    </section>
+
+    <div class="base-background">
+      <section class="our-story">
+        <div class="content" data-animate="fade-in">
+          <div class="logo">
+            <img src="assets/images/logo.png" alt="" data-animate="flip-vertical-left">
+          </div>
+          <div class="subtext" data-animate="fade-in" data-i18n="ourstory.subtext">Chuyện chúng mình</div>
+          <div class="couple-name" data-animate="fade-in" data-i18n="ourstory.coupleName">Anh & Vũ</div>
+          <div class="gallery">
+            <div class="row">
+              <div class="box-img" data-animate="fade-in" data-preview></div>
+            </div>
+            <div class="row">
+              <div class="column">
+                <div class="box-img" data-animate="fade-right" data-preview></div>
+              </div>
+              <div class="column">
+                <div class="box-img" data-animate="fade-left" data-preview></div>
+              </div>
+            </div>
+          </div>
+          <div class="text" data-animate="fade-in">
+            <!-- <p>Giữa xứ sở sương mù phủ trắng, trong những ngày nắng
+              hiếm hoi, chúng con/mình đã tìm thấy nhau. Hơn 6 năm
+              bên nhau với đủ hỉ - nộ - ái - ố, tụi con/mình đã học được
+              cách lắng nghe, thấu hiểu và cùng trưởng thành.</p>
+            <p>Mỗi giai đoạn đều mang một tên gọi, một cột mốc và một
+              câu chuyện riêng nhưng có điều không đổi là tụi
+              con/mình vẫn luôn chọn “nhau” để cùng đi qua những
+              cột mốc ấy. Tình yêu của chúng con/mình đã tiến xa
+              thêm 1 bước - Trở thành một gia đình nhỏ hạnh phúc
+              mãi mãi về sau.</p> -->
+          </div>
+        </div>
+      </section>
+
+      <section class="invite">
+        <div class="content" data-animate="fade-in">
+          <div class="logo">
+            <img src="assets/images/logo.png" alt="" data-animate="flip-vertical-left">
+          </div>
+          <div class="parent-info" data-animate="fade-in">
+            <div class="bride-family" data-i18n="invite.bride_parents">
+              Nhà gái: <span class="bold">Cố phụ Huỳnh Lê Hùng - Cố mẫu Nguyễn Thị Như Hoa</span>
+            </div>
+            <div class="groom-family" data-i18n="invite.groom_parents">
+              Nhà trai: <span class="bold">Ông Vũ Thái Bình - Bà Nguyễn Thị Ngọc Dung</span>
+            </div>
+          </div>
+
+          <!-- <div class="invite-giatien" data-animate="fade-in">
+          <div class="label">Hôn lễ được cử hành tại tư gia vào lúc:</div>
+          <div class="time">09:00 | 21.09.2026</div>
+        </div> -->
+
+          <div class="invite-text">
+            <p class="text" data-animate="fade-in" data-i18n="invite.text">
+              TRÂN TRỌNG KÍNH MỜI QUÝ KHÁCH <br />
+              ĐẾN THAM DỰ TIỆC MỪNG LỄ THÀNH HÔN CỦA
+            </p>
+            <div class="couple-name" data-animate="fade-in">
+              <div class="husband" data-i18n="invite.husbandName">Vũ Nguyên Vũ</div>
+              <div class="character">&</div>
+              <div class="wife" data-i18n="invite.wifeName">Huỳnh Hoàng Anh</div>
+            </div>
+          </div>
+
+          <div class="couple-img">
+            <img src="assets/images/couple/frame_couple.png" data-animate="flip-vertical-left" alt="">
+          </div>
+
+          <div class="time-block">
+            <div class="label" data-animate="fade-in" data-i18n="invite.timeLabel">
+              VÀO LÚC: 18 GIỜ 00
+            </div>
+            <div class="days-of-week" data-animate="fade-in" data-i18n="invite.dayOfWeek">
+              THỨ BẢY
+            </div>
+            <div class="grid" data-animate="fade-in">
+              <div class="month" data-i18n="invite.month">THÁNG 2</div>
+              <div class="date">27</div>
+              <div class="year" data-i18n="invite.year">NĂM 2027</div>
+            </div>
+            <div class="lunar-year" data-animate="fade-in" data-i18n="invite.lunarDate">(Tức ngày 22 tháng 01 năm Đinh
+              Mùi)</div>
+          </div>
+
+          <!-- <div class="divider">
+            <img src="assets/images/divider_01.png" alt="" data-animate="flip-vertical-left">
+          </div> -->
+
+          <div class="location-block">
+            <div class="label" data-animate="fade-in" data-i18n="invite.locationLabel">
+              Địa điểm
+            </div>
+            <div class="name" data-animate="fade-in" data-i18n="invite.locationName">
+              Nhà Hàng Côn Sơn
+            </div>
+            <p class="address" data-animate="fade-in" data-i18n="invite.locationAddress">
+              80 Trần Quốc Thảo, Phường Xuân Hòa, <br>
+              Thành phố Hồ Chí Minh
+            </p>
+          </div>
+          <div class="btn-wrap" data-animate="fade-in">
+            <a target="_blank" href="https://maps.app.goo.gl/1CTJS7gcTFC2v3k89" class="map-btn fade-in"
+              data-i18n="invite.locationMap">Bản đồ</a>
+          </div>
+
+          <!-- <div class="map-img" data-animate="fade-in">
+          <img src="assets/images/map_img.png" alt="" />
+        </div> -->
+        </div>
+      </section>
+
+      <section class="timeline">
+        <div class="content timeline-content" data-animate="fade-in">
+          <div class="title" data-animate="fade-in" data-i18n="timeline.title">Timeline</div>
+          <div class="timeline-items">
+            <!-- <img src="assets/images/tree.png" class="timeline-tree" alt=""> -->
+            <div class="tl-item tl-item-1">
+              <div class="icon">
+                <img src="assets/images/icons/gate.png" class="icon-animate" alt="" />
+              </div>
+              <div class="text-box">
+                <p class="time desc">18:00</p>
+                <p class="label desc" data-i18n="timeline.guestArrival">Đón khách</p>
+              </div>
+            </div>
+            <!-- <div class="tl-item tl-item-2">
+            <div class="icon">
+              <img src="assets/images/icons/rings.png" class="icon-animate" alt="" />
+            </div>
+            <div class="text-box">
+              <p class="time">17:00</p>
+              <p class="label">Lễ Thành Hôn</p>
+            </div>
+          </div> -->
+            <div class="tl-item tl-item-3">
+              <div class="icon">
+                <img src="assets/images/icons/dinner.png" class="icon-animate" alt="" />
+              </div>
+              <div class="text-box">
+                <p class="time">19:00</p>
+                <p class="label" data-i18n="timeline.dinner">Khai tiệc</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery">
+        <div class="content" data-animate="fade-in">
+          <div class="row">
+            <div class="box-img" data-animate="zoom-in" data-preview></div>
+          </div>
+          <div class="row">
+            <div class="column">
+              <div class="row-child">
+                <div class="box-img" data-animate="zoom-in" data-preview></div>
+              </div>
+              <div class="row-child">
+                <div class="box-img" data-animate="zoom-in" data-preview></div>
+              </div>
+            </div>
+            <div class="column">
+              <div class="row-child">
+                <div class="box-img" data-animate="zoom-in" data-preview></div>
+              </div>
+              <div class="row-child">
+                <div class="box-img" data-animate="zoom-in" data-preview></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="dresscode">
+        <div class="content" data-animate="fade-in">
+          <!-- <div class="divider">
+            <img src="assets/images/divider_01.png" data-animate="flip-vertical-left" alt="">
+          </div> -->
+          <div class="title" data-animate="fade-in" data-i18n="dresscode.title">Dresscode</div>
+          <div class="subtext" data-animate="fade-in" data-i18n="dresscode.description">
+            CHÚNG MÌNH XIN PHÉP GỬI ĐẾN ANH/CHỊ/BẠN <br>
+            BẢNG MÀU GỢI Ý CHO NGÀY VUI NÀY.
+          </div>
+          <div class="grid">
+            <div class="item color1">
+              <div class="icon">
+                <img src="assets/images/color_01.png" alt="">
+              </div>
+              <div class="label" data-i18n="dresscode.beige">BE</div>
+            </div>
+            <div class="item color2">
+              <div class="icon">
+                <img src="assets/images/color_02.png" alt="">
+              </div>
+              <div class="label" data-i18n="dresscode.pink">Hồng <br>PASTEL</div>
+            </div>
+            <div class="item color3">
+              <div class="icon">
+                <img src="assets/images/color_03.png" alt="">
+              </div>
+              <div class="label" data-i18n="dresscode.green">Xanh lá</div>
+            </div>
+            <div class="item color4">
+              <div class="icon">
+                <img src="assets/images/color_04.png" alt="">
+              </div>
+              <div class="label" data-i18n="dresscode.brown">Nâu</div>
+            </div>
+          </div>
+          <div class="divider-01">
+            <img src="assets/images/divider_02.png" data-animate="flip-vertical-left" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="album">
+        <div class="content" data-animate="fade-in">
+          <h2 class="titile" data-animate="fade-in" data-i18n="album.title">Album photo</h2>
+          <div class="swiper main-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="assets/images/album/1.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/2.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/3.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/4.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/5.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/6.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/7.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/8.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/9.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/10.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/11.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/12.jpg" />
+              </div>
+            </div>
+            <!-- <div class="swiper-pagination"></div> -->
+
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+          </div>
+          <div class="swiper thumb-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <img src="assets/images/album/1.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/2.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/3.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/4.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/5.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/6.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/7.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/8.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/9.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/10.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/11.jpg" />
+              </div>
+              <div class="swiper-slide">
+                <img src="assets/images/album/12.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rsvp">
+        <div class="content" data-animate="fade-in">
+          <div class="header">
+            <div class="title" data-animate="fade-in" data-i18n="rsvp.title">
+              Xác nhận tham dự
+            </div>
+            <div class="subtext" data-animate="fade-in">
+              <div data-i18n="rsvp.description">Kính mong Quý khách xác nhận tham dự <strong>trước ngày
+                  10.01.2027</strong></div>
+              <p data-i18n="rsvp.email">Email: tonyvuicloud@gmail.com</p>
+              <p data-i18n="rsvp.phone">Điện thoại: +61 478 767078 / +84 931488291</p>
+              <div class="thank" data-i18n="rsvp.thanks">Trân trọng cảm ơn Quý khách</div>
+            </div>
+            <hr />
+          </div>
+
+          <form id="rsvpForm-nhagai" class="rsvp-form" data-animate="fade-in">
+            <div class="form-group confirm">
+              <!-- <p class="subtitle">
+              PLEASE LET US KNOW YOUR AVAILABILITY:
+            </p> -->
+              <div class="button-group confirm">
+                <div class="radio-wrapper">
+                  <input type="radio" id="confirm-27" name="confirm" value="SẼ THAM DỰ" required checked />
+                  <label for="confirm-27" class="radio-label" data-i18n="rsvp.attending">
+                    TÔI SẼ THAM DỰ
+                  </label>
+                </div>
+                <div class="radio-wrapper">
+                  <input type="radio" id="confirm-29" name="confirm" value="KHÔNG THỂ THAM DỰ" />
+                  <label for="confirm-29" class="radio-label" data-i18n="rsvp.notAttending">
+                    TÔI KHÔNG THỂ THAM DỰ
+                  </label>
+                </div>
+              </div>
+              <div class="field-error-message" data-field="confirm"></div>
+            </div>
+
+            <!-- <div class="form-group name">
+            <textarea id="name" name="name" placeholder="WHAT ARE THE NAME OF ALL ATTENDING GUESTS? 
+              Tên khách mời tham dự"></textarea>
+            <div class="field-error-message" data-field="name"></div>
+          </div>
+          <div class="form-group guest-info">
+            <textarea id="guest-info" name="guest_info" placeholder="PLEASE PROVIDE YOUR CONTACT INFORMATION.
+              Vui lòng cung cấp thông tin liên hệ."></textarea>
+            <div class="field-error-message" data-field="guest_info"></div>
+          </div> -->
+
+            <div class="form-group name" data-animate="fade-in-end">
+              <input type="text" id="name" name="name" data-i18n-placeholder="rsvp.namePlaceholder"
+                placeholder="Tên Khách Mời" required />
+            </div>
+
+            <div class="form-group guest-number" data-animate="fade-in-end">
+              <!-- <div class="label">
+                Số khách mời tham dự <br />
+                <i>/How many people are you bringing?/</i>
+              </div> -->
+              <input type="text" id="attendance" name="guests_number" data-i18n-placeholder="rsvp.guestCountPlaceholder"
+                placeholder="Số Người Đi Kèm" />
+            </div>
+
+            <!-- <div class="form-group" data-animate="fade-in-end">
+              <textarea
+                id="guest-names"
+                name="guests_names"
+                placeholder="TÊN KHÁCH MỜI ĐI CÙNG BẠN - WHAT ARE YOUR GUESTS NAMES?"
+              ></textarea>
+            </div> -->
+
+            <!-- <div class="form-group related">
+            <p class="subtitle">
+              DO YOU HAVE ANY DIETARY RESTRICTIONS OR ALLERGIES?
+            </p>
+            <i class="subtitle-vi">
+              BẠN CÓ HẠN CHẾ HOẶC DỊ ỨNG VỀ ẨM THỰC KHÔNG?
+            </i>
+            <div class="button-group">
+              <div class="radio-wrapper">
+                <input type="radio" id="related_1" name="related" value="Yes" />
+                <label for="related_1" class="radio-label">
+                  YES &nbsp; · &nbsp; <i>Có</i>
+                </label>
+              </div>
+              <div class="radio-wrapper">
+                <input type="radio" id="related_2" name="related" value="No" />
+                <label for="related_2" class="radio-label">
+                  NO &nbsp; · &nbsp; <i>Không</i>
+                </label>
+              </div>
+            </div>
+            <div class="field-error-message" data-field="related"></div>
+          </div>
+
+          <div class="form-group note">
+            <textarea id="note" name="note" placeholder="PLEASE SPECIFY &nbsp; · &nbsp; Vui lòng ghi rõ"></textarea>
+            <div class="field-error-message" data-field="note"></div>
+          </div> -->
+
+            <div class="form-group" data-animate="fade-in-end">
+              <textarea id="message" name="wish" data-i18n-placeholder="rsvp.messagePlaceholder"
+                placeholder="Hãy gửi lời nhắn đến Cô Dâu và Chú Rể nhé!"></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <span data-i18n="rsvp.submit">Xác nhận</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <section class="end">
+        <div class="content" data-animate="fade-in">
+          <div class="title" data-animate="fade-in" data-i18n="ending.title">
+            Lời cảm ơn <br>
+            đặc biệt
+          </div>
+          <div class="logo">
+            <img src="assets/images/logo_02.png" data-animate="flip-vertical-left" alt="">
+          </div>
+          <div class="couple-img" data-animate="flip" data-preview>
+          </div>
+          <div class="text-block" data-animate="fade-in-end">
+            <div class="quote">
+              <img src="assets/images/quote.png" alt="">
+            </div>
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph1">
+              Chúng con biết rằng, chẳng có hành trình nào thật sự trọn vẹn
+              nếu đi một mình.
+            </p>
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph2">
+              Cảm ơn gia đình hai bên đã luôn yêu thương và thấu hiểu. Cảm
+              ơn bạn bè đã đồng hành, lắng nghe và chia sẻ từng niềm vui nhỏ.
+              Và cảm ơn nhau – vì đã chọn ở lại, cùng nhau trưởng thành, và
+              gìn giữ tình yêu này.
+            </p>
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph3">Ngày hôm ấy sẽ là của chúng con, nhưng niềm vui
+              ấy, xin được
+              chia sẻ chung với tất cả mọi người.</p>
+            <div class="quote quote-2">
+              <img src="assets/images/quote.png" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section class="contact">
+        <div class="content">
+          <div class="thank">Trân trọng cảm ơn Quý khách</div>
+          <p>Email: tonyvuicloud@gmail.com</p>
+          <p>Điện thoại: +61 478 767078 / +84 931488291</p>
+        </div>
+      </section> -->
+    </div>
+
+    <div class="music-box">
+      <div class="label">
+        <div id="musicLabel" class="musicLabel" data-i18n="music.label">Turn the</br> Music on</div>
+      </div>
+      <div class="player" id="player-btn" aria-label="Play/Pause">
+        <img id="iconSvg" src="assets/images/cd.png" alt="Music Icon" />
+      </div>
+    </div>
+    <audio id="audio" preload="auto"
+      src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/music/Cant%20Help%20Falling%20In%20Love%20%20Cinematic%20Orchestral%20Cover%20%20Emotional%20(mp3cut.net).mp3"
+      loop type="audio/mpeg"></audio>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/gsap-animations.js"></script>
+  <!-- <script src="assets/js/letter.js"></script> -->
+  <script src="assets/js/main.js"></script>
+  <!-- <script>
+    const qs = (selector, parent = document) => parent.querySelector(selector);
+    function startCountdown(targetDate) {
+      const daysEl = qs("#days");
+      const hoursEl = qs("#hours");
+      const minsEl = qs("#mins");
+      const secsEl = qs("#secs");
+
+      if (!daysEl || !hoursEl || !minsEl || !secsEl) return;
+
+      const timer = setInterval(update, 1000);
+      update();
+
+      function update() {
+        const distance = targetDate - Date.now();
+
+        if (distance <= 0) {
+          clearInterval(timer);
+          daysEl.textContent =
+            hoursEl.textContent =
+            minsEl.textContent =
+            secsEl.textContent =
+            "00";
+          return;
+        }
+
+        const days = Math.floor(distance / 86400000);
+        const hours = Math.floor((distance % 86400000) / 3600000);
+        const mins = Math.floor((distance % 3600000) / 60000);
+        const secs = Math.floor((distance % 60000) / 1000);
+
+        daysEl.textContent = String(days).padStart(2, "0");
+        hoursEl.textContent = String(hours).padStart(2, "0");
+        minsEl.textContent = String(mins).padStart(2, "0");
+        secsEl.textContent = String(secs).padStart(2, "0");
+      }
+    }
+    startCountdown(new Date("2026-09-19T11:00:00"));
+  </script> -->
+</body>
+
+</html>

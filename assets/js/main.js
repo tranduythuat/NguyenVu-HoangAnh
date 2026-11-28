@@ -446,7 +446,7 @@
     const bg = section.querySelector(".cover-bg");
     // const divider = section.querySelector(".divider-flower");
     const title = section.querySelector(".timeline-title");
-    const items = section.querySelectorAll(".timeline-item");
+    const items = section.querySelectorAll(".tl-item");
 
     const tl = gsap.timeline({
       scrollTrigger: {
@@ -498,7 +498,7 @@
     // =========================
     items.forEach((item, index) => {
       const icon = item.querySelector(".icon-animate");
-      const time = item.querySelector(".time");
+      const desc = item.querySelector(".desc");
       const overlap = index === 0 ? 0 : 0.2 + index * 0.1;
 
       // Item fade
@@ -519,9 +519,9 @@
           icon,
           {
             scale: 0,
-            rotation: -120,
+            rotation: -320,
             opacity: 0,
-            duration: 0.7,
+            duration: 1,
             ease: "back.out(1.6)"
           },
           "<0.2"
@@ -529,9 +529,9 @@
       }
 
       // Time fade
-      if (time) {
+      if (desc) {
         tl.from(
-          time,
+          desc,
           {
             opacity: 0,
             y: 20,
