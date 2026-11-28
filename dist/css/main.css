@@ -1282,7 +1282,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
   justify-content: start;
   align-items: center;
   flex-direction: column;
-  padding-top: 5%;
+  padding-top: 15%;
   perspective: 1000px;
 }
 .end .content .title {

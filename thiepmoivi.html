@@ -56,20 +56,20 @@
         <div class="divider">
           <img src="assets/images/divider_00.png" alt="">
         </div>
-        <div class="welcome">WELCOME TO OUR WEDDING</div>
+        <div class="welcome" data-i18n="hero.welcome">WELCOME TO OUR WEDDING</div>
         <div class="couple-name" data-i18n="hero.coupleName">Hoàng Anh & Nguyên Vũ</div>
         <div class="date">27.02.2027</div>
       </div>
     </section>
 
     <div class="base-background">
-      <section class="our-story">
+      <section class="our-story" data-animate="fade-in">
         <div class="content">
           <div class="logo">
             <img src="assets/images/logo.png" alt="" data-animate="flip-vertical-left">
           </div>
           <div class="subtext" data-animate="fade-in" data-i18n="ourstory.subtext">Chuyện chúng mình</div>
-          <div class="couple-name" data-animate="fade-in">Anh & Vũ</div>
+          <div class="couple-name" data-animate="fade-in" data-i18n="ourstory.coupleName">Anh & Vũ</div>
           <div class="gallery">
             <div class="row">
               <div class="box-img" data-animate="fade-in" data-preview></div>
@@ -178,7 +178,7 @@
 
       <section class="timeline">
         <div class="content timeline-content">
-          <div class="title" data-animate="fade-in">Timeline</div>
+          <div class="title" data-animate="fade-in" data-i18n="timeline.title">Timeline</div>
           <div class="timeline-items">
             <!-- <img src="assets/images/tree.png" class="timeline-tree" alt=""> -->
             <div class="tl-item tl-item-1">
@@ -187,7 +187,7 @@
               </div>
               <div class="text-box">
                 <p class="time">18:00</p>
-                <p class="label">Đón khách</p>
+                <p class="label" data-i18n="timeline.guestArrival">Đón khách</p>
               </div>
             </div>
             <!-- <div class="tl-item tl-item-2">
@@ -205,7 +205,7 @@
               </div>
               <div class="text-box">
                 <p class="time">19:00</p>
-                <p class="label">Khai tiệc</p>
+                <p class="label" data-i18n="timeline.dinner">Khai tiệc</p>
               </div>
             </div>
           </div>
@@ -243,8 +243,8 @@
           <!-- <div class="divider">
             <img src="assets/images/divider_01.png" data-animate="flip-vertical-left" alt="">
           </div> -->
-          <div class="title" data-animate="fade-in">Dresscode</div>
-          <div class="subtext" data-animate="fade-in">
+          <div class="title" data-animate="fade-in" data-i18n="dresscode.title">Dresscode</div>
+          <div class="subtext" data-animate="fade-in" data-i18n="dresscode.description">
             CHÚNG MÌNH XIN PHÉP GỬI ĐẾN ANH/CHỊ/BẠN <br>
             BẢNG MÀU GỢI Ý CHO NGÀY VUI NÀY.
           </div>
@@ -253,25 +253,25 @@
               <div class="icon">
                 <img src="assets/images/color_01.png" alt="">
               </div>
-              <div class="label">BE</div>
+              <div class="label" data-i18n="dresscode.beige">BE</div>
             </div>
             <div class="item color2">
               <div class="icon">
                 <img src="assets/images/color_02.png" alt="">
               </div>
-              <div class="label">Hồng <br>PASTEL</div>
+              <div class="label" data-i18n="dresscode.pink">Hồng <br>PASTEL</div>
             </div>
             <div class="item color3">
               <div class="icon">
                 <img src="assets/images/color_03.png" alt="">
               </div>
-              <div class="label">Xanh lá</div>
+              <div class="label" data-i18n="dresscode.green">Xanh lá</div>
             </div>
             <div class="item color4">
               <div class="icon">
                 <img src="assets/images/color_04.png" alt="">
               </div>
-              <div class="label">Nâu</div>
+              <div class="label" data-i18n="dresscode.brown">Nâu</div>
             </div>
           </div>
           <div class="divider-01">
@@ -282,7 +282,7 @@
 
       <section class="album">
         <div class="content">
-          <h2 class="titile" data-animate="fade-in">Album photo</h2>
+          <h2 class="titile" data-animate="fade-in" data-i18n="album.title">Album photo</h2>
           <div class="swiper main-swiper">
             <div class="swiper-wrapper">
               <div class="swiper-slide">
@@ -373,14 +373,15 @@
       <section class="rsvp">
         <div class="content">
           <div class="header">
-            <div class="title" data-animate="fade-in">
+            <div class="title" data-animate="fade-in" data-i18n="rsvp.title">
               Xác nhận tham dự
             </div>
             <div class="subtext" data-animate="fade-in">
-              Kính mong Quý khách xác nhận tham dự <strong>trước ngày 10.01.2027</strong>
-              <p>Email: tonyvuicloud@gmail.com</p>
-              <p>Điện thoại: +61 478 767078 / +84 931488291</p>
-              <div class="thank">Trân trọng cảm ơn Quý khách</div>
+              <div data-i18n="rsvp.description">Kính mong Quý khách xác nhận tham dự <strong>trước ngày
+                  10.01.2027</strong></div>
+              <p data-i18n="rsvp.email">Email: tonyvuicloud@gmail.com</p>
+              <p data-i18n="rsvp.phone">Điện thoại: +61 478 767078 / +84 931488291</p>
+              <div class="thank" data-i18n="rsvp.thanks">Trân trọng cảm ơn Quý khách</div>
             </div>
             <hr />
           </div>
@@ -393,13 +394,13 @@
               <div class="button-group confirm">
                 <div class="radio-wrapper">
                   <input type="radio" id="confirm-27" name="confirm" value="SẼ THAM DỰ" required checked />
-                  <label for="confirm-27" class="radio-label">
+                  <label for="confirm-27" class="radio-label" data-i18n="rsvp.attending">
                     TÔI SẼ THAM DỰ
                   </label>
                 </div>
                 <div class="radio-wrapper">
                   <input type="radio" id="confirm-29" name="confirm" value="KHÔNG THỂ THAM DỰ" />
-                  <label for="confirm-29" class="radio-label">
+                  <label for="confirm-29" class="radio-label" data-i18n="rsvp.notAttending">
                     TÔI KHÔNG THỂ THAM DỰ
                   </label>
                 </div>
@@ -419,7 +420,8 @@
           </div> -->
 
             <div class="form-group name" data-animate="fade-in-end">
-              <input type="text" id="name" name="name" placeholder="Tên Khách Mời" required />
+              <input type="text" id="name" name="name" data-i18n-placeholder="rsvp.namePlaceholder"
+                placeholder="Tên Khách Mời" required />
             </div>
 
             <div class="form-group guest-number" data-animate="fade-in-end">
@@ -427,7 +429,8 @@
                 Số khách mời tham dự <br />
                 <i>/How many people are you bringing?/</i>
               </div> -->
-              <input type="text" id="attendance" name="guests_number" placeholder="Số Người Đi Kèm" />
+              <input type="text" id="attendance" name="guests_number" data-i18n-placeholder="rsvp.guestCountPlaceholder"
+                placeholder="Số Người Đi Kèm" />
             </div>
 
             <!-- <div class="form-group" data-animate="fade-in-end">
@@ -468,11 +471,12 @@
           </div> -->
 
             <div class="form-group" data-animate="fade-in-end">
-              <textarea id="message" name="wish" placeholder="Hãy gửi lời nhắn đến Cô Dâu và Chú Rể nhé!"></textarea>
+              <textarea id="message" name="wish" data-i18n-placeholder="rsvp.messagePlaceholder"
+                placeholder="Hãy gửi lời nhắn đến Cô Dâu và Chú Rể nhé!"></textarea>
             </div>
 
             <button type="submit" class="submit-btn">
-              Xác nhận
+              <span data-i18n="rsvp.submit">Xác nhận</span>
             </button>
           </form>
         </div>
@@ -480,7 +484,7 @@
 
       <section class="end">
         <div class="content">
-          <div class="title" data-animate="fade-in">
+          <div class="title" data-animate="fade-in" data-i18n="ending.title">
             Lời cảm ơn <br>
             đặc biệt
           </div>
@@ -493,17 +497,18 @@
             <div class="quote">
               <img src="assets/images/quote.png" alt="">
             </div>
-            <p data-animate="fade-in-end">
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph1">
               Chúng con biết rằng, chẳng có hành trình nào thật sự trọn vẹn
               nếu đi một mình.
             </p>
-            <p data-animate="fade-in-end">
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph2">
               Cảm ơn gia đình hai bên đã luôn yêu thương và thấu hiểu. Cảm
               ơn bạn bè đã đồng hành, lắng nghe và chia sẻ từng niềm vui nhỏ.
               Và cảm ơn nhau – vì đã chọn ở lại, cùng nhau trưởng thành, và
               gìn giữ tình yêu này.
             </p>
-            <p data-animate="fade-in-end">Ngày hôm ấy sẽ là của chúng con, nhưng niềm vui ấy, xin được
+            <p data-animate="fade-in-end" data-i18n="ending.paragraph3">Ngày hôm ấy sẽ là của chúng con, nhưng niềm vui
+              ấy, xin được
               chia sẻ chung với tất cả mọi người.</p>
             <div class="quote quote-2">
               <img src="assets/images/quote.png" alt="">
@@ -523,7 +528,7 @@
 
     <div class="music-box">
       <div class="label">
-        <div id="musicLabel" class="musicLabel">Turn the</br> Music on</div>
+        <div id="musicLabel" class="musicLabel" data-i18n="music.label">Turn the</br> Music on</div>
       </div>
       <div class="player" id="player-btn" aria-label="Play/Pause">
         <img id="iconSvg" src="assets/images/cd.png" alt="Music Icon" />
