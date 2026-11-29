@@ -221,9 +221,14 @@
 
     applyTranslations(initialLang);
 
-    // if (!urlLang && defaultLang === DEFAULT_LANG) {
-    //   showPopup();
-    // }
+    if (urlLang) {
+      // Language is chosen via URL param; no popup needed.
+      applyTranslations(urlLang);
+    } else {
+      // No lang param: show the language picker so the visitor can choose.
+      applyTranslations(DEFAULT_LANG);
+      showPopup();
+    }
   }
 
   if (document.readyState === "loading") {
