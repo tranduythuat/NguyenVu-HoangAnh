@@ -18,6 +18,7 @@
 
   <link rel="stylesheet" href="dist/css/main.css" />
   <link rel="stylesheet" href="assets/css/lang.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.2.0/css/font-awesome.min.css" rel="stylesheet"
     type="text/css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
@@ -45,6 +46,23 @@
       </div> -->
     </div>
   </div>
+
+  <!-- Language select popup - shown on first visit -->
+  <div id="langOverlay" class="lang-overlay">
+    <div class="lang-popup">
+      <div class="lang-popup-title">Chọn ngôn ngữ<br>
+        <i>Select Language</i>
+      </div>
+      <!-- <div class="lang-popup-subtitle">
+                Vui lòng chọn ngôn ngữ hiển thị / Please choose your preferred language
+              </div> -->
+      <div class="lang-popup-buttons">
+        <button type="button" class="lang-btn" data-lang="vi">Tiếng Việt</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Small switcher to change language any time -->
   <div class="top-actions">
     <button type="button" id="langSwitcher" class="lang-switcher" aria-label="Switch language"></button>
@@ -72,14 +90,14 @@
           <div class="couple-name" data-animate="fade-in" data-i18n="ourstory.coupleName">Anh & Vũ</div>
           <div class="gallery">
             <div class="row">
-              <div class="box-img" data-animate="fade-in" data-preview></div>
+              <a href="assets/images/our_story/1.jpg" class="box-img glightbox" data-gallery="our-story" data-animate="fade-in" aria-label="View photo"></a>
             </div>
             <div class="row">
               <div class="column">
-                <div class="box-img" data-animate="fade-right" data-preview></div>
+                <a href="assets/images/our_story/2.jpg" class="box-img glightbox" data-gallery="our-story" data-animate="fade-right" aria-label="View photo"></a>
               </div>
               <div class="column">
-                <div class="box-img" data-animate="fade-left" data-preview></div>
+                <a href="assets/images/our_story/3.jpg" class="box-img glightbox" data-gallery="our-story" data-animate="fade-left" aria-label="View photo"></a>
               </div>
             </div>
           </div>
@@ -215,23 +233,23 @@
       <section class="gallery">
         <div class="content" data-animate="fade-in">
           <div class="row">
-            <div class="box-img" data-animate="zoom-in" data-preview></div>
+            <a href="assets/images/gallery/1.jpg" class="box-img glightbox" data-gallery="wedding-gallery" data-animate="zoom-in" aria-label="View photo"></a>
           </div>
           <div class="row">
             <div class="column">
               <div class="row-child">
-                <div class="box-img" data-animate="zoom-in" data-preview></div>
+                <a href="assets/images/gallery/2.jpg" class="box-img glightbox" data-gallery="wedding-gallery" data-animate="zoom-in" aria-label="View photo"></a>
               </div>
               <div class="row-child">
-                <div class="box-img" data-animate="zoom-in" data-preview></div>
+                <a href="assets/images/gallery/3.jpg" class="box-img glightbox" data-gallery="wedding-gallery" data-animate="zoom-in" aria-label="View photo"></a>
               </div>
             </div>
             <div class="column">
               <div class="row-child">
-                <div class="box-img" data-animate="zoom-in" data-preview></div>
+                <a href="assets/images/gallery/4.jpg" class="box-img glightbox" data-gallery="wedding-gallery" data-animate="zoom-in" aria-label="View photo"></a>
               </div>
               <div class="row-child">
-                <div class="box-img" data-animate="zoom-in" data-preview></div>
+                <a href="assets/images/gallery/5.jpg" class="box-img glightbox" data-gallery="wedding-gallery" data-animate="zoom-in" aria-label="View photo"></a>
               </div>
             </div>
           </div>
@@ -491,8 +509,7 @@
           <div class="logo">
             <img src="assets/images/logo_02.png" data-animate="flip-vertical-left" alt="">
           </div>
-          <div class="couple-img" data-animate="flip" data-preview>
-          </div>
+          <a href="assets/images/couple/end.jpg" class="couple-img glightbox" data-gallery="wedding-gallery" data-animate="flip" aria-label="View photo"></a>
           <div class="text-block" data-animate="fade-in-end">
             <div class="quote">
               <img src="assets/images/quote.png" alt="">
@@ -540,12 +557,14 @@
   </div>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/gsap-animations.js"></script>
   <!-- <script src="assets/js/letter.js"></script> -->
   <script src="assets/js/main.js"></script>
+  <script>GLightbox({ selector: '.glightbox' });</script>
   <!-- <script>
     const qs = (selector, parent = document) => parent.querySelector(selector);
     function startCountdown(targetDate) {

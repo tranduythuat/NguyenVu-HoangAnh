@@ -107,7 +107,6 @@
       "ending.paragraph2": "Thank you to both our families for your love and understanding. Thank you to our friends for being by our side, listening, and sharing every little joy. And thank you to each other—for choosing to stay, grow together, and cherish this love.",
       "ending.paragraph3": "That day will belong to us, and we would love to share its joy with everyone.",
       "music.label": "Turn the <br>music on",
-
     }
   };
 

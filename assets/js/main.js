@@ -864,6 +864,7 @@
       "fade-in-end": gsapFadeInForEnd,
       "fade-in-yoyo": gsapFadeInThenYoyo,
       "fade-in-pulse": gsapFadeInThenPulse,
+      "zoom-in": gsapZoomIn,
 
       "fade-right": gsapFadeRight,
       "fade-left": gsapFadeLeft,
