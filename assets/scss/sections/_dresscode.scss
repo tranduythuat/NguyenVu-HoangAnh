@@ -3,12 +3,15 @@
 
 .dresscode {
     width: 100%;
+    background: url('../../assets/images/invite_bg.png') no-repeat bottom / 100%;
+    aspect-ratio: 500 / 380;
 
     .content {
         width: 100%;
         @include flex-center;
         flex-direction: column;
-        padding: 8% 0;
+        background: url('../../assets/images/dresscode_content_bg_vn.png') no-repeat center / 90%;
+        aspect-ratio: 500 / 400;
 
         .divider {
             img {
@@ -17,16 +20,14 @@
         }
 
         .title {
-            font-family: $font-PinyonScriptRegular;
-            font-size: 40px;
-            margin: 5% 0 3%;
+            font-size: 38px;
+            margin: 0% 0 3%;
         }
 
         .subtext {
             line-height: 2;
-            margin-bottom: 8%;
+            margin-bottom: 2%;
             font-size: 9.11px;
-            font-family: $font-MontserratRegular;
 
             .bold {
                 font-family: $font-gothamBold;
@@ -34,12 +35,18 @@
         }
 
         .grid {
-            width: 100%;
+            width: 76%;
+            // display: grid;
+            // grid-template-columns: repeat(8, 1fr);
+            flex-wrap: wrap;
             display: flex;
             justify-content: center;
-            gap: 6%;
+            gap: 2%;
 
             .item {
+                width: 22%;
+                margin-bottom: 4%;
+
                 .icon {
                     margin-bottom: 10%;
 
@@ -52,6 +59,8 @@
                     font-size: 9.11px;
                     text-transform: uppercase;
                 }
+
+
             }
         }
 

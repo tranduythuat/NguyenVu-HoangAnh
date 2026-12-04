@@ -3,11 +3,11 @@
 
 .end {
     width: 100%;
+    background: url('../../assets/images/end_bg.png') no-repeat center / 100%;
 
     .content {
-        aspect-ratio: 500 / 780;
+        aspect-ratio: 500 / 820;
         width: 100%;
-        background: url('../../assets/images/ourstory_bg.png') no-repeat center / 95%;
         display: flex;
         justify-content: start;
         align-items: center;
@@ -16,10 +16,10 @@
         perspective: 1000px;
 
         .title {
-            font-family: $font-UVNBucThu;
-            font-size: 40px;
-            line-height: .9;
-            margin-top: 16%;
+            // font-family: $font-UVNBucThu;
+            font-size: 32px;
+            line-height: 1.2;
+            margin-top: 7%;
         }
 
         .logo {
@@ -38,19 +38,56 @@
             background: url('../../assets/images/couple/end.jpg') no-repeat 50% 66% / cover;
         }
 
+        .video-box {
+            position: relative;
+
+            .video-overlay {
+                position: absolute;
+                bottom: 5%;
+                right: 5%;
+                // width: 100%;
+                // height: 100%;
+                // background: rgba(0, 0, 0, 0.5);
+                // display: flex;
+                // flex-direction: column;
+                // justify-content: center;
+                // align-items: center;
+                color: white;
+                text-align: center;
+
+                h2 {
+                    font-size: 11px;
+                    margin-bottom: 2%;
+                    font-weight: 300;
+                }
+
+                p {
+                    font-size: 11px;
+                    text-align: right;
+                }
+            }
+        }
+
+        .couple-video {
+            width: 100%;
+            max-width: 300px;
+            aspect-ratio: 300 / 170;
+        }
+
+
         .text-block {
             max-width: 338px;
             width: 100%;
             @include flex-center;
             flex-direction: column;
-            padding: 5% 2% 0;
+            padding: 5% 3% 0;
 
             p {
                 line-height: 2;
                 margin-bottom: 5%;
                 text-align: justify;
                 text-align-last: center;
-                font-size: 9.3px;
+                font-size: 10.3px;
             }
 
             .quote {
@@ -68,7 +105,7 @@
 
         @media (max-width: 500px) {
             .title {
-                font-size: calc((40 / 500) * 100vw);
+                font-size: calc((32 / 500) * 100vw);
             }
 
             .logo {
@@ -77,11 +114,26 @@
                 }
             }
 
+            .video-box {
+                .video-overlay {
+
+                    h2,
+                    p {
+                        font-size: calc((11 / 500) * 100vw);
+                    }
+                }
+            }
+
+            .couple-video {
+                max-width: calc((300 / 500) * 100vw);
+                height: calc((170 / 500) * 100vw);
+            }
+
             .text-block {
                 max-width: calc((338 / 500) * 100vw);
 
                 p {
-                    font-size: calc((9.3 / 500) * 100vw);
+                    font-size: calc((10.3 / 500) * 100vw);
                 }
 
                 .quote {

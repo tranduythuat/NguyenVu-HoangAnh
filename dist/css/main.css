@@ -109,16 +109,12 @@ section {
   position: relative;
   overflow: hidden;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.281);
-  color: rgb(255, 255, 255);
-  font-family: "MontserratBold", sans-serif;
+  color: #100f0d;
+  font-family: "Lora", sans-serif;
   font-size: 9.11px;
   display: none;
   opacity: 0;
 }
-.container .base-background {
-  background: url("../../assets/images/base_bg.jpg") no-repeat top/100%;
-}
-
 /* music */
 .music-box {
   display: flex;
@@ -463,8 +459,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
   font-weight: 300;
 }
 .hero .content .couple-name {
-  font-family: "QerginasFrenchstyle", sans-serif;
-  font-size: 32px;
+  font-family: "UVNBucThu", sans-serif;
+  font-size: 46px;
   line-height: 1.5;
 }
 @media (max-width: 500px) {
@@ -476,7 +472,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
     font-size: 3vw;
   }
   .hero .content .couple-name {
-    font-size: 6.4vw;
+    font-size: 9.2vw;
   }
 }
 
@@ -484,54 +480,76 @@ div:where(.swal2-container) img:where(.swal2-image) {
   width: 100%;
 }
 .invite .content {
-  aspect-ratio: 494/1450;
-  background: url("../../assets/images/invite_bg.png") no-repeat center/94%;
   width: 100%;
   display: flex;
   justify-content: start;
   flex-direction: column;
   align-items: center;
-  padding: 5% 0;
+}
+.invite .content .invite-block {
+  background: url("../../assets/images/invite_bg.png") no-repeat center/100%;
+  width: 100%;
+  aspect-ratio: 500/775;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.invite .content .invite-block .invite-content {
+  max-width: 400px;
+  aspect-ratio: 400/600;
+  width: 100%;
+  background: url("../../assets/images/invite_content_bg.png") no-repeat center/100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.invite .content .date-time-block {
+  aspect-ratio: 500/1130;
+  width: 100%;
+  background: url("../../assets/images/date_time_bg.png") no-repeat center/110%;
+  background-color: #fff;
+}
+.invite .content .date-time-block .date-time-content {
+  aspect-ratio: 400/550;
+  background: url("../../assets/images/date_time_frame.png") no-repeat center/80%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+.invite .content .date-time-block .date-time-content .wax {
+  position: absolute;
+  bottom: 10%;
+  left: 74%;
+  transform: translateX(-50%);
+  max-width: 100px;
 }
 .invite .content .logo {
-  margin-top: 16%;
-  margin-bottom: 3%;
+  margin-bottom: 5%;
 }
 .invite .content .logo img {
   max-width: 53px;
 }
 .invite .content .parent-info {
   text-transform: uppercase;
-  font-family: "MontserratRegular", sans-serif;
   font-size: 10px;
   line-height: 1.8;
   margin-top: 5%;
-}
-.invite .content .invite-giatien {
-  margin-top: 8%;
-}
-.invite .content .invite-giatien .label {
-  font-family: "MontserratBold", sans-serif;
-  font-size: 10.5px;
-  text-transform: uppercase;
-}
-.invite .content .invite-giatien .time {
-  font-family: "Lora", sans-serif;
-  font-size: 32px;
 }
 .invite .content .invite-text {
   margin-top: 5%;
 }
 .invite .content .invite-text .text {
-  font-family: "MontserratRegular", sans-serif;
   font-size: 12.5px;
   line-height: 2;
   text-transform: uppercase;
   margin-bottom: 15%;
 }
 .invite .content .invite-text .couple-name {
-  font-family: "QerginasFrenchstyle", sans-serif;
-  font-size: 42px;
+  font-family: "UVNBucThu", sans-serif;
+  font-size: 50px;
   line-height: 1.3;
   margin-top: 8%;
   margin-bottom: 5%;
@@ -547,15 +565,13 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .invite .content .time-block {
   width: 100%;
-  font-family: "MontserratRegular", sans-serif;
-  margin-top: 10%;
 }
 .invite .content .time-block .label {
-  font-size: 15px;
+  font-size: 12px;
   margin-bottom: 4%;
 }
 .invite .content .time-block .days-of-week {
-  font-size: 20px;
+  font-size: 18px;
 }
 .invite .content .time-block .grid {
   width: 100%;
@@ -566,22 +582,21 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .invite .content .time-block .grid .month,
 .invite .content .time-block .grid .year {
-  font-size: 20px;
+  font-size: 18px;
   width: 22%;
   text-align: center;
-  border-bottom: 2px solid rgb(255, 255, 255);
-  border-top: 2px solid rgb(255, 255, 255);
+  border-bottom: 2px solid #100f0d;
+  border-top: 2px solid #100f0d;
   padding: 1.6% 0;
 }
 .invite .content .time-block .grid .date {
-  font-size: 60px;
+  font-size: 54px;
   display: flex;
   justify-content: center;
   align-items: center;
 }
 .invite .content .time-block .lunar-year {
-  font-size: 10.5px;
-  font-family: "MontserratItalic", sans-serif;
+  font-size: 10px;
   text-transform: uppercase;
 }
 .invite .content .divider {
@@ -591,22 +606,20 @@ div:where(.swal2-container) img:where(.swal2-image) {
   max-width: 76px;
 }
 .invite .content .location-block {
-  font-family: "MontserratBold", sans-serif;
   margin-top: 15%;
 }
 .invite .content .location-block .label {
   text-transform: uppercase;
-  font-size: 12px;
+  font-size: 11px;
   margin-bottom: 5%;
 }
 .invite .content .location-block .name {
   font-family: "QerginasFrenchstyle", sans-serif;
-  font-size: 40px;
+  font-size: 36px;
   margin-bottom: 3%;
 }
 .invite .content .location-block .address {
-  font-size: 14px;
-  font-family: "MontserratRegular", sans-serif;
+  font-size: 12px;
 }
 .invite .content .btn-wrap {
   margin-top: 4%;
@@ -614,45 +627,34 @@ div:where(.swal2-container) img:where(.swal2-image) {
 .invite .content .btn-wrap .map-btn {
   display: block;
   text-decoration: none;
-  color: rgb(255, 255, 255);
-  font-size: 13.3px;
-  font-family: "MontserratRegular", sans-serif;
-  width: 236px;
+  color: #100f0d;
+  font-size: 12px;
+  font-family: inherit;
+  width: 150px;
   padding: 1% 0 2%;
   background-color: transparent;
   border-radius: 15px;
-  border: 2px solid rgb(255, 255, 255);
+  border: 2px solid #100f0d;
   text-transform: uppercase;
 }
-.invite .content.nha-trai-21-9 .logo {
-  margin-top: 20%;
-  margin-bottom: 5%;
-}
-.invite .content.nha-trai-21-9 .invite-text {
-  margin-top: 8%;
-}
-.invite .content.nha-trai-21-9 .invite-text .couple-name {
-  margin-top: 8%;
-  margin-bottom: 5%;
-}
 @media (max-width: 500px) {
+  .invite .content .invite-block .invite-content {
+    max-width: 80vw;
+  }
+  .invite .content .date-time-block .date-time-content .wax {
+    max-width: 20vw;
+  }
   .invite .content .logo img {
     max-width: 10.6vw;
   }
   .invite .content .parent-info {
     font-size: 2vw;
   }
-  .invite .content .invite-giatien .label {
-    font-size: 2.1vw;
-  }
-  .invite .content .invite-giatien .time {
-    font-size: 6.4vw;
-  }
   .invite .content .invite-text .text {
     font-size: 2.5vw;
   }
   .invite .content .invite-text .couple-name {
-    font-size: 8.4vw;
+    font-size: 10vw;
   }
   .invite .content .invite-text .couple-name .character {
     font-size: 6vw;
@@ -661,38 +663,38 @@ div:where(.swal2-container) img:where(.swal2-image) {
     max-width: 47.6vw;
   }
   .invite .content .time-block .label {
-    font-size: 3vw;
+    font-size: 2.4vw;
   }
   .invite .content .time-block .days-of-week {
-    font-size: 4vw;
+    font-size: 3.6vw;
   }
   .invite .content .time-block .grid .month,
   .invite .content .time-block .grid .year {
-    font-size: 4vw;
+    font-size: 3.6vw;
   }
   .invite .content .time-block .grid .date {
-    font-size: 12vw;
+    font-size: 10.8vw;
   }
   .invite .content .time-block .lunar-year {
-    font-size: 2.1vw;
+    font-size: 2vw;
   }
   .invite .content .divider img {
     max-width: 15.2vw;
   }
   .invite .content .location-block .label {
-    font-size: 2.4vw;
+    font-size: 2.2vw;
   }
   .invite .content .location-block .name {
-    font-size: 8vw;
+    font-size: 7.2vw;
   }
   .invite .content .location-block .address {
-    font-size: 2.8vw;
+    font-size: 2.4vw;
   }
   .invite .content .btn-wrap .map-btn {
-    font-size: 2.66vw;
-    width: 47.2vw;
+    font-size: 2.4vw;
+    width: 30vw;
     border-radius: 3vw;
-    border: 0.4vw solid rgb(255, 255, 255);
+    border: 0.4vw solid #100f0d;
   }
 }
 
@@ -700,23 +702,19 @@ div:where(.swal2-container) img:where(.swal2-image) {
   width: 100%;
 }
 .timeline .content {
-  aspect-ratio: 500/700;
   width: 100%;
-  height: 740px;
   display: flex;
   justify-content: start;
   flex-direction: column;
   align-items: center;
 }
 .timeline .content .title {
-  font-size: 64px;
-  font-family: "UVNBucThu", sans-serif;
-  margin-top: 36%;
+  font-size: 60px;
 }
 .timeline .content .timeline-items {
   width: 100%;
   height: 100%;
-  padding-top: 10%;
+  padding-top: 7%;
 }
 .timeline .content .timeline-items .timeline-tree {
   position: absolute;
@@ -729,33 +727,30 @@ div:where(.swal2-container) img:where(.swal2-image) {
   align-items: center;
   align-items: center;
   flex-direction: column;
-  margin-bottom: 5%;
+  margin-bottom: 6%;
 }
 .timeline .content .timeline-items .tl-item .icon {
   margin-bottom: 1%;
 }
 .timeline .content .timeline-items .tl-item .icon img {
-  max-width: 48px;
+  max-width: 62px;
 }
 .timeline .content .timeline-items .tl-item .text-box p {
   margin-bottom: 5%;
-  font-size: 14px;
+  font-size: 15px;
 }
 @media (max-width: 500px) {
-  .timeline .content {
-    height: 148vw;
-  }
   .timeline .content .title {
-    font-size: 12.8vw;
+    font-size: 12vw;
   }
   .timeline .content .timeline-items .timeline-tree {
     max-width: 6.4vw;
   }
   .timeline .content .timeline-items .tl-item .icon img {
-    max-width: 9.6vw;
+    max-width: 12.4vw;
   }
   .timeline .content .timeline-items .tl-item .text-box p {
-    font-size: 2.8vw;
+    font-size: 3vw;
   }
 }
 
@@ -822,6 +817,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .dresscode {
   width: 100%;
+  background: url("../../assets/images/invite_bg.png") no-repeat bottom/100%;
+  aspect-ratio: 500/380;
 }
 .dresscode .content {
   width: 100%;
@@ -829,30 +826,34 @@ div:where(.swal2-container) img:where(.swal2-image) {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 8% 0;
+  background: url("../../assets/images/dresscode_content_bg_vn.png") no-repeat center/90%;
+  aspect-ratio: 500/400;
 }
 .dresscode .content .divider img {
   max-width: 76px;
 }
 .dresscode .content .title {
-  font-family: "PinyonScript-Regular", sans-serif;
-  font-size: 40px;
-  margin: 5% 0 3%;
+  font-size: 38px;
+  margin: 0% 0 3%;
 }
 .dresscode .content .subtext {
   line-height: 2;
-  margin-bottom: 8%;
+  margin-bottom: 2%;
   font-size: 9.11px;
-  font-family: "MontserratRegular", sans-serif;
 }
 .dresscode .content .subtext .bold {
   font-family: "SVN-gothamBold", sans-serif;
 }
 .dresscode .content .grid {
-  width: 100%;
+  width: 76%;
+  flex-wrap: wrap;
   display: flex;
   justify-content: center;
-  gap: 6%;
+  gap: 2%;
+}
+.dresscode .content .grid .item {
+  width: 22%;
+  margin-bottom: 4%;
 }
 .dresscode .content .grid .item .icon {
   margin-bottom: 10%;
@@ -893,16 +894,16 @@ div:where(.swal2-container) img:where(.swal2-image) {
 
 .our-story {
   width: 100%;
+  background: url("../../assets/images/ourstory_bg_01.png") no-repeat center/108%;
 }
 .our-story .content {
-  aspect-ratio: 500/820;
+  aspect-ratio: 500/860;
   width: 100%;
-  background: url("../../assets/images/ourstory_bg.png") no-repeat center/95%;
   display: flex;
   justify-content: start;
   align-items: center;
   flex-direction: column;
-  padding-top: 18%;
+  padding-top: 16%;
 }
 .our-story .content .logo {
   margin-top: 10%;
@@ -912,20 +913,20 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .our-story .content .title {
   font-size: 15px;
-  margin: 3% 0 1%;
+  margin: 8% 0 1%;
   color: #918e5b;
 }
 .our-story .content .couple-name {
-  font-family: "QerginasFrenchstyle", sans-serif;
+  font-family: "UVNBucThu", sans-serif;
   font-size: 46px;
-  margin-bottom: 5%;
+  margin-bottom: 3%;
 }
 .our-story .content .subtext {
   font-size: 13px;
-  margin: 5% 0;
+  margin: 3% 0 1%;
 }
 .our-story .content .gallery {
-  width: 66%;
+  width: 55%;
 }
 .our-story .content .gallery .box-img {
   display: block;
@@ -934,7 +935,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .our-story .content .gallery .row:nth-child(1) {
   width: 100%;
-  aspect-ratio: 312/150;
+  aspect-ratio: 312/130;
   margin-bottom: 2%;
 }
 .our-story .content .gallery .row:nth-child(1) .box-img {
@@ -950,21 +951,21 @@ div:where(.swal2-container) img:where(.swal2-image) {
   width: 49%;
 }
 .our-story .content .gallery .row:nth-child(2) .column:nth-child(1) .box-img {
-  background: url("../../assets/images/our_story/2.jpg") no-repeat 50% 67%/100%;
+  background: url("../../assets/images/our_story/2.jpg") no-repeat 50% 49%/133%;
 }
 .our-story .content .gallery .row:nth-child(2) .column:nth-child(2) .box-img {
-  background: url("../../assets/images/our_story/3.jpg") no-repeat 23% 88%/155%;
+  background: url("../../assets/images/our_story/3.jpg") no-repeat 61% 59%/147%;
 }
 .our-story .content .text {
-  padding: 0 8%;
-  text-align: justify;
+  padding: 0 21%;
+  text-align: center;
   text-align-last: center;
-  margin-top: 8%;
+  margin-top: 3%;
 }
 .our-story .content .text p {
   font-size: 10.6px;
   line-height: 1.5;
-  margin-bottom: 5%;
+  margin-bottom: 1%;
 }
 @media (max-width: 500px) {
   .our-story .content .logo img {
@@ -986,15 +987,20 @@ div:where(.swal2-container) img:where(.swal2-image) {
 
 .album {
   width: 100%;
+  background: url("../../assets/images/album_bg.png") no-repeat top/100%;
 }
 .album .content {
   width: 100%;
+  padding: 0% 0 5%;
+}
+.album .content .divider-01 img {
+  max-width: 174px;
 }
 .album .content h2 {
-  font-family: "UVNBucThu", sans-serif;
-  font-size: 61px;
+  font-size: 50px;
   font-weight: 300;
   margin: 2% 0 2%;
+  color: #fff;
 }
 .album .content .swiper {
   width: 100%;
@@ -1005,14 +1011,18 @@ div:where(.swal2-container) img:where(.swal2-image) {
   border-radius: 10px;
   overflow: hidden;
 }
+.album .content .main-swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 .album .content .main-swiper .swiper-button-next,
 .album .content .main-swiper .swiper-button-prev {
-  color: rgb(255, 255, 255);
+  color: #100f0d;
 }
 .album .content .main-swiper img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 .album .content .thumb-swiper {
   box-sizing: border-box;
@@ -1028,7 +1038,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
 .album .content .thumb-swiper .swiper-slide-thumb-active {
   opacity: 1;
   border-radius: 10px;
-  border: 2px solid rgb(255, 255, 255);
+  border: 2px solid #100f0d;
 }
 .album .content .thumb-swiper img {
   width: 100%;
@@ -1056,7 +1066,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
   }
   .album .content .swiper .thumb-swiper .swiper-slide-thumb-active {
     border-radius: 1vw;
-    border: 0.2vw solid rgb(255, 255, 255);
+    border: 0.2vw solid #100f0d;
   }
   .album .content .swiper .thumb-swiper img {
     border-radius: 2vw;
@@ -1070,10 +1080,10 @@ div:where(.swal2-container) img:where(.swal2-image) {
 
 .rsvp {
   width: 100%;
+  background: url("../../assets/images/rsvp_bg.png") no-repeat center/110%;
 }
 .rsvp .content {
   width: 100%;
-  font-family: "SVN-GothamBook", sans-serif;
   position: relative;
   padding: 5% 0 10%;
 }
@@ -1081,9 +1091,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
   padding: 5% 10% 0%;
 }
 .rsvp .content .header .title {
-  font-size: 51px;
+  font-size: 40px;
   font-weight: 300;
-  font-family: "UVNBucThu", sans-serif;
   margin-bottom: 5%;
 }
 .rsvp .content .header .subtext {
@@ -1097,8 +1106,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
   font-family: "SVN-gothamBold", sans-serif;
 }
 .rsvp .content .header hr {
-  border-top: 1px dashed rgb(255, 255, 255);
-  border-bottom: 1px dashed rgb(255, 255, 255);
+  border-top: 1px dashed #100f0d;
+  border-bottom: 1px dashed #100f0d;
   margin: 8% 0;
 }
 .rsvp .content .rsvp-form {
@@ -1128,17 +1137,18 @@ div:where(.swal2-container) img:where(.swal2-image) {
   text-align: center;
   display: flex;
   align-items: center;
-  border: 1px solid rgb(255, 255, 255);
+  border: 1px solid #100f0d;
   aspect-ratio: 192/35;
-  color: rgb(255, 255, 255);
+  color: #100f0d;
+  font-size: 11px;
 }
 .rsvp .content .rsvp-form .button-group .radio-label:hover {
-  background: rgb(255, 255, 255);
-  color: #5a0e10;
+  background: #100f0d;
+  color: white;
 }
 .rsvp .content .rsvp-form .button-group .radio-wrapper input[type=radio]:checked + .radio-label {
-  background: rgb(255, 255, 255);
-  color: #5a0e10;
+  background: #100f0d;
+  color: white;
 }
 .rsvp .content .rsvp-form .form-group {
   margin-bottom: 3%;
@@ -1151,10 +1161,10 @@ div:where(.swal2-container) img:where(.swal2-image) {
   padding: 2%;
   border-radius: 8px;
   background: transparent;
-  font-size: 11px;
-  color: rgb(255, 255, 255);
+  font-size: 12px;
+  color: #100f0d;
   outline: none;
-  border: 1px solid rgb(255, 255, 255);
+  border: 1px solid #100f0d;
   transition: border-color 0.3s ease;
 }
 .rsvp .content .rsvp-form .form-group input[type=text]:focus,
@@ -1170,7 +1180,7 @@ div:where(.swal2-container) img:where(.swal2-image) {
 .rsvp .content .rsvp-form .form-group input::placeholder,
 .rsvp .content .rsvp-form .form-group textarea::placeholder {
   white-space: pre-line;
-  color: rgb(255, 255, 255);
+  color: #100f0d;
   /* Cho phép hiển thị xuống dòng trong placeholder */
 }
 .rsvp .content .rsvp-form .form-group.guest-number {
@@ -1208,8 +1218,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
 .rsvp .content .rsvp-form .submit-btn {
   width: 35%;
   padding: 2% 0;
-  background: rgb(255, 255, 255);
-  color: #5a0e10;
+  background: #100f0d;
+  color: white;
   border: none;
   border-radius: 8px;
   font-weight: 600;
@@ -1219,12 +1229,12 @@ div:where(.swal2-container) img:where(.swal2-image) {
   letter-spacing: 1px;
   transition: background 0.3s ease;
   margin-top: 5%;
-  border: 1px solid rgb(255, 255, 255);
+  border: 1px solid #100f0d;
 }
 .rsvp .content .rsvp-form .submit-btn:hover {
-  background: rgb(96, 5, 5);
-  border: 1px solid rgb(255, 255, 255);
-  color: rgb(255, 255, 255);
+  background: rgb(154, 154, 154);
+  border: 1px solid #100f0d;
+  color: #100f0d;
 }
 .rsvp .content .rsvp-form .submit-btn:active {
   transform: scale(0.98);
@@ -1240,18 +1250,19 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 @media (max-width: 500px) {
   .rsvp .content .header .title {
-    font-size: 10.2vw;
+    font-size: 8vw;
   }
   .rsvp .content .header .subtext {
     font-size: 2.4vw;
   }
   .rsvp .content .rsvp-form .button-group .radio-label {
     border-radius: 1.6vw;
+    font-size: 2.2vw;
   }
   .rsvp .content .rsvp-form .form-group input[type=text],
   .rsvp .content .rsvp-form .form-group input[type=number],
   .rsvp .content .rsvp-form .form-group textarea {
-    font-size: 2.2vw;
+    font-size: 2.4vw;
     border-radius: 1.6vw;
   }
   .rsvp .content .rsvp-form .form-group textarea {
@@ -1269,11 +1280,11 @@ div:where(.swal2-container) img:where(.swal2-image) {
 
 .end {
   width: 100%;
+  background: url("../../assets/images/end_bg.png") no-repeat center/100%;
 }
 .end .content {
-  aspect-ratio: 500/780;
+  aspect-ratio: 500/820;
   width: 100%;
-  background: url("../../assets/images/ourstory_bg.png") no-repeat center/95%;
   display: flex;
   justify-content: start;
   align-items: center;
@@ -1282,10 +1293,9 @@ div:where(.swal2-container) img:where(.swal2-image) {
   perspective: 1000px;
 }
 .end .content .title {
-  font-family: "UVNBucThu", sans-serif;
-  font-size: 40px;
-  line-height: 0.9;
-  margin-top: 16%;
+  font-size: 32px;
+  line-height: 1.2;
+  margin-top: 7%;
 }
 .end .content .logo {
   margin-top: 4%;
@@ -1300,6 +1310,30 @@ div:where(.swal2-container) img:where(.swal2-image) {
   width: 60%;
   background: url("../../assets/images/couple/end.jpg") no-repeat 50% 66%/cover;
 }
+.end .content .video-box {
+  position: relative;
+}
+.end .content .video-box .video-overlay {
+  position: absolute;
+  bottom: 5%;
+  right: 5%;
+  color: white;
+  text-align: center;
+}
+.end .content .video-box .video-overlay h2 {
+  font-size: 11px;
+  margin-bottom: 2%;
+  font-weight: 300;
+}
+.end .content .video-box .video-overlay p {
+  font-size: 11px;
+  text-align: right;
+}
+.end .content .couple-video {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 300/170;
+}
 .end .content .text-block {
   max-width: 338px;
   width: 100%;
@@ -1307,14 +1341,14 @@ div:where(.swal2-container) img:where(.swal2-image) {
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  padding: 5% 2% 0;
+  padding: 5% 3% 0;
 }
 .end .content .text-block p {
   line-height: 2;
   margin-bottom: 5%;
   text-align: justify;
   text-align-last: center;
-  font-size: 9.3px;
+  font-size: 10.3px;
 }
 .end .content .text-block .quote {
   margin-bottom: 5%;
@@ -1327,16 +1361,24 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 @media (max-width: 500px) {
   .end .content .title {
-    font-size: 8vw;
+    font-size: 6.4vw;
   }
   .end .content .logo img {
     max-width: 13vw;
+  }
+  .end .content .video-box .video-overlay h2,
+  .end .content .video-box .video-overlay p {
+    font-size: 2.2vw;
+  }
+  .end .content .couple-video {
+    max-width: 60vw;
+    height: 34vw;
   }
   .end .content .text-block {
     max-width: 67.6vw;
   }
   .end .content .text-block p {
-    font-size: 1.86vw;
+    font-size: 2.06vw;
   }
   .end .content .text-block .quote img {
     max-width: 5.2vw;

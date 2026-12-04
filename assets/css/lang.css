@@ -20,7 +20,7 @@
 }
 
 @font-face {
-  font-family: 'Lora';
+  font-family: 'Qerginas';
   src: url('../../assets/fonts/1FTV-VIP-Qerginas-Frenchstyle-Serif.otf') format('truetype');
   font-weight: normal;
   font-style: normal;
@@ -60,7 +60,7 @@
   text-align: center;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.281);
   animation: lang-pop-in 0.25s ease-out;
-  font-family: "MontserratRegular", sans-serif;
+  font-family: "Lora", sans-serif;
 }
 
 @keyframes lang-pop-in {
@@ -78,7 +78,7 @@
 .lang-popup-title {
   font-size: 20px;
   font-weight: 700;
-  color: #5a0e10;
+  color: #430e41;
   margin-bottom: 5%;
   letter-spacing: 0.5px;
 }
@@ -104,9 +104,9 @@
 .lang-btn {
   flex: 1 1 130px;
   padding: 3%;
-  border: 1.5px solid #5a0e10;
+  border: 1.5px solid #430e41;
   background: transparent;
-  color: #5a0e10;
+  color: #430e41;
   border-radius: 6px;
   font-size: 14px;
   font-weight: 600;
@@ -118,7 +118,7 @@
 
 .lang-btn:hover,
 .lang-btn:focus-visible {
-  background: #5a0e10;
+  background: #430e41;
   color: #f8f3eb;
 }
 
@@ -150,15 +150,15 @@
   width: 100%;
   aspect-ratio: 10 / 3;
   border-radius: 55px;
-  border: 1.5px solid #5a0e10;
+  border: 1.5px solid #430e41;
   background: #ffffff;
-  color: #5a0e10;
+  color: #430e41;
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
   box-shadow: 0 3px 7px rgba(0, 0, 0, 0.2);
   transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
-  font-family: "MontserratRegular", sans-serif;
+  font-family: "Lora", sans-serif;
 }
 
 .lang-switcher:hover {

@@ -3,16 +3,24 @@
 
 .our-story {
     width: 100%;
+    background:
+        // url('../../assets/images/date_time_bg.png') no-repeat center / 95%,
+        url('../../assets/images/ourstory_bg_01.png') no-repeat center / 108%;
+
+    // &.aus {
+    //     background:
+    //         // url('../../assets/images/date_time_bg.png') no-repeat center / 95%,
+    //         url('../../assets/images/ourstory_bg_01.png') no-repeat center / 110%;
+    // }
 
     .content {
-        aspect-ratio: 500 / 820;
+        aspect-ratio: 500 / 860;
         width: 100%;
-        background: url('../../assets/images/ourstory_bg.png') no-repeat center / 95%;
         display: flex;
         justify-content: start;
         align-items: center;
         flex-direction: column;
-        padding-top: 18%;
+        padding-top: 16%;
 
         .logo {
             margin-top: 10%;
@@ -24,23 +32,23 @@
 
         .title {
             font-size: 15px;
-            margin: 3% 0 1%;
+            margin: 8% 0 1%;
             color: $title-color;
         }
 
         .couple-name {
-            font-family: $font-QerginasFrenchstyle;
+            font-family: $font-UVNBucThu;
             font-size: 46px;
-            margin-bottom: 5%;
+            margin-bottom: 3%;
         }
 
         .subtext {
             font-size: 13px;
-            margin: 5% 0;
+            margin: 3% 0 1%;
         }
 
         .gallery {
-            width: 66%;
+            width: 55%;
 
             .box-img {
                 display: block;
@@ -50,7 +58,7 @@
 
             .row:nth-child(1) {
                 width: 100%;
-                aspect-ratio: 312 / 150;
+                aspect-ratio: 312 / 130;
                 margin-bottom: 2%;
 
                 .box-img {
@@ -70,28 +78,28 @@
 
                 .column:nth-child(1) {
                     .box-img {
-                        background: url('../../assets/images/our_story/2.jpg') no-repeat 50% 67% / 100%;
+                        background: url('../../assets/images/our_story/2.jpg') no-repeat 50% 49% / 133%;
                     }
                 }
 
                 .column:nth-child(2) {
                     .box-img {
-                        background: url('../../assets/images/our_story/3.jpg') no-repeat 23% 88% / 155%;
+                        background: url('../../assets/images/our_story/3.jpg') no-repeat 61% 59%/147%;
                     }
                 }
             }
         }
 
         .text {
-            padding: 0 8%;
-            text-align: justify;
+            padding: 0 21%;
+            text-align: center;
             text-align-last: center;
-            margin-top: 8%;
+            margin-top: 3%;
 
             p {
                 font-size: 10.6px;
                 line-height: 1.5;
-                margin-bottom: 5%;
+                margin-bottom: 1%;
             }
         }
 

@@ -5,18 +5,56 @@
     width: 100%;
 
     .content {
-        aspect-ratio: 494 / 1450;
-        background: url('../../assets/images/invite_bg.png') no-repeat center / 94%;
+        // aspect-ratio: 494 / 1450;
+        // background: url('../../assets/images/invite_bg.png') no-repeat center / 94%;
         width: 100%;
         display: flex;
         justify-content: start;
         flex-direction: column;
         align-items: center;
-        padding: 5% 0;
+        // padding: 5% 0;
+
+        .invite-block {
+            background: url('../../assets/images/invite_bg.png') no-repeat center / 100%;
+            width: 100%;
+            aspect-ratio: 500 / 775;
+            @include flex-center;
+
+            .invite-content {
+                max-width: 400px;
+                aspect-ratio: 400 / 600;
+                width: 100%;
+                background: url('../../assets/images/invite_content_bg.png') no-repeat center / 100%;
+                @include flex-center;
+                flex-direction: column;
+            }
+        }
+
+        .date-time-block {
+            aspect-ratio: 500 / 1130;
+            width: 100%;
+            background: url('../../assets/images/date_time_bg.png') no-repeat center / 110%;
+            background-color: #fff;
+
+            .date-time-content {
+                aspect-ratio: 400 / 550;
+                background: url('../../assets/images/date_time_frame.png') no-repeat center / 80%;
+                @include flex-center;
+                flex-direction: column;
+                position: relative;
+
+                .wax {
+                    position: absolute;
+                    bottom: 10%;
+                    left: 74%;
+                    transform: translateX(-50%);
+                    max-width: 100px;
+                }
+            }
+        }
 
         .logo {
-            margin-top: 16%;
-            margin-bottom: 3%;
+            margin-bottom: 5%;
 
             img {
                 max-width: 53px;
@@ -25,25 +63,9 @@
 
         .parent-info {
             text-transform: uppercase;
-            font-family: $font-MontserratRegular;
             font-size: 10px;
             line-height: 1.8;
             margin-top: 5%;
-        }
-
-        .invite-giatien {
-            margin-top: 8%;
-
-            .label {
-                font-family: $font-MontserratBold;
-                font-size: 10.5px;
-                text-transform: uppercase;
-            }
-
-            .time {
-                font-family: $font-lora;
-                font-size: 32px;
-            }
         }
 
 
@@ -51,7 +73,6 @@
             margin-top: 5%;
 
             .text {
-                font-family: $font-MontserratRegular;
                 font-size: 12.5px;
                 line-height: 2;
                 text-transform: uppercase;
@@ -59,8 +80,8 @@
             }
 
             .couple-name {
-                font-family: $font-QerginasFrenchstyle;
-                font-size: 42px;
+                font-family: $font-UVNBucThu;
+                font-size: 50px;
                 line-height: 1.3;
                 margin-top: 8%;
                 margin-bottom: 5%;
@@ -81,16 +102,14 @@
 
         .time-block {
             width: 100%;
-            font-family: $font-MontserratRegular;
-            margin-top: 10%;
 
             .label {
-                font-size: 15px;
+                font-size: 12px;
                 margin-bottom: 4%;
             }
 
             .days-of-week {
-                font-size: 20px;
+                font-size: 18px;
             }
 
             .grid {
@@ -102,7 +121,7 @@
 
                 .month,
                 .year {
-                    font-size: 20px;
+                    font-size: 18px;
                     width: 22%;
                     text-align: center;
                     border-bottom: 2px solid $text-color;
@@ -111,14 +130,14 @@
                 }
 
                 .date {
-                    font-size: 60px;
+                    font-size: 54px;
                     @include flex-center;
                 }
             }
 
             .lunar-year {
-                font-size: 10.5px;
-                font-family: $font-MontserratItalic;
+                font-size: 10px;
+                // font-family: $font-MontserratItalic;
                 text-transform: uppercase;
             }
         }
@@ -132,24 +151,22 @@
         }
 
         .location-block {
-            font-family: $font-MontserratBold;
             margin-top: 15%;
 
             .label {
                 text-transform: uppercase;
-                font-size: 12px;
+                font-size: 11px;
                 margin-bottom: 5%;
             }
 
             .name {
                 font-family: $font-QerginasFrenchstyle;
-                font-size: 40px;
+                font-size: 36px;
                 margin-bottom: 3%;
             }
 
             .address {
-                font-size: 14px;
-                font-family: $font-MontserratRegular;
+                font-size: 12px;
             }
         }
 
@@ -160,9 +177,9 @@
                 display: block;
                 text-decoration: none;
                 color: $text-color;
-                font-size: 13.3px;
-                font-family: $font-MontserratRegular;
-                width: 236px;
+                font-size: 12px;
+                font-family: inherit;
+                width: 150px;
                 padding: 1% 0 2%;
                 background-color: transparent;
                 border-radius: 15px;
@@ -171,23 +188,21 @@
             }
         }
 
-        &.nha-trai-21-9 {
-            .logo {
-                margin-top: 20%;
-                margin-bottom: 5%;
-            }
-
-            .invite-text {
-                margin-top: 8%;
-
-                .couple-name {
-                    margin-top: 8%;
-                    margin-bottom: 5%;
+        @media (max-width: 500px) {
+            .invite-block {
+                .invite-content {
+                    max-width: calc((400 / 500) * 100vw);
                 }
             }
-        }
 
-        @media (max-width: 500px) {
+            .date-time-block {
+                .date-time-content {
+                    .wax {
+                        max-width: calc((100 / 500) * 100vw);
+                    }
+                }
+            }
+
             .logo {
                 img {
                     max-width: calc((53 / 500) * 100vw);
@@ -198,23 +213,13 @@
                 font-size: calc((10 / 500) * 100vw);
             }
 
-            .invite-giatien {
-                .label {
-                    font-size: calc((10.5 / 500) * 100vw);
-                }
-
-                .time {
-                    font-size: calc((32 / 500) * 100vw);
-                }
-            }
-
             .invite-text {
                 .text {
                     font-size: calc((12.5 / 500) * 100vw);
                 }
 
                 .couple-name {
-                    font-size: calc((42 / 500) * 100vw);
+                    font-size: calc((50 / 500) * 100vw);
 
                     .character {
                         font-size: calc((30 / 500) * 100vw);
@@ -230,27 +235,27 @@
 
             .time-block {
                 .label {
-                    font-size: calc((15 / 500) * 100vw);
+                    font-size: calc((12 / 500) * 100vw);
                 }
 
                 .days-of-week {
-                    font-size: calc((20 / 500) * 100vw);
+                    font-size: calc((18 / 500) * 100vw);
                 }
 
                 .grid {
 
                     .month,
                     .year {
-                        font-size: calc((20 / 500) * 100vw);
+                        font-size: calc((18 / 500) * 100vw);
                     }
 
                     .date {
-                        font-size: calc((60 / 500) * 100vw);
+                        font-size: calc((54 / 500) * 100vw);
                     }
                 }
 
                 .lunar-year {
-                    font-size: calc((10.5 / 500) * 100vw);
+                    font-size: calc((10 / 500) * 100vw);
                 }
             }
 
@@ -262,22 +267,22 @@
 
             .location-block {
                 .label {
-                    font-size: calc((12 / 500) * 100vw);
+                    font-size: calc((11 / 500) * 100vw);
                 }
 
                 .name {
-                    font-size: calc((40 / 500) * 100vw);
+                    font-size: calc((36 / 500) * 100vw);
                 }
 
                 .address {
-                    font-size: calc((14 / 500) * 100vw);
+                    font-size: calc((12 / 500) * 100vw);
                 }
             }
 
             .btn-wrap {
                 .map-btn {
-                    font-size: calc((13.3 / 500) * 100vw);
-                    width: calc((236 / 500) * 100vw);
+                    font-size: calc((12 / 500) * 100vw);
+                    width: calc((150 / 500) * 100vw);
                     border-radius: calc((15 / 500) * 100vw);
                     border: calc((2 / 500) * 100vw) solid $text-color;
                 }
