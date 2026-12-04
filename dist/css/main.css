@@ -303,11 +303,15 @@ div:where(.swal2-container) img:where(.swal2-image) {
 .letter-section {
   width: 100%;
   max-width: 500px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .letter-section .content {
   width: 100%;
-  aspect-ratio: 1080/1920;
-  background: url("../../assets/images/letter.jpg");
+  aspect-ratio: 500/350;
+  background: url("../../assets/images/letter.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -316,7 +320,6 @@ div:where(.swal2-container) img:where(.swal2-image) {
   align-items: center;
   flex-direction: column;
   color: #c9818e;
-  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.439);
   position: relative;
   cursor: pointer;
   perspective: 1000px;
