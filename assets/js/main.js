@@ -156,6 +156,7 @@
   function initPage() {
     const tl = gsap.timeline({ paused: true });
     const audio = document.querySelector("#audio");
+    const coupleVideo = document.querySelector(".couple-video");
     const openCard = document.getElementById("open-card");
     const params = new URLSearchParams(window.location.search);
     const isCardOpened = params.get("opened") === "1";
@@ -166,9 +167,17 @@
       window.history.replaceState({}, "", url);
     }
 
+    function playCoupleVideo() {
+      if (!coupleVideo) return;
+      coupleVideo.play().catch((err) => {
+        console.log("Video playback blocked:", err);
+      });
+    }
+
     if (isCardOpened) {
       gsap.set(".letter-section", { display: "none", opacity: 0 });
       gsap.set(".container", { display: "block", opacity: 1 });
+      playCoupleVideo();
       requestAnimationFrame(initMainContent);
       return;
     }
@@ -198,6 +207,7 @@
 
           // 💥 Re-init animation cho container
           initMainContent();
+          playCoupleVideo();
           // initMusic();
 
           // initDresscodeAnimation();
