@@ -369,6 +369,12 @@ div:where(.swal2-container) img:where(.swal2-image) {
   margin-bottom: 3%;
   text-align: center;
 }
+.letter-section.aus .content {
+  background: url("../../assets/images/letter_aus.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
 @media (max-width: 500px) {
   .letter-section .content img.left {
     max-width: 50vw;
@@ -834,6 +840,12 @@ div:where(.swal2-container) img:where(.swal2-image) {
   flex-direction: column;
   background: url("../../assets/images/dresscode_content_bg_vn.png") no-repeat center/90%;
   aspect-ratio: 500/400;
+}
+.dresscode .content.aus {
+  background: url("../../assets/images/dresscode_content_bg_aus.png") no-repeat center/90%;
+}
+.dresscode .content.aus .grid {
+  gap: 0%;
 }
 .dresscode .content .divider img {
   max-width: 76px;

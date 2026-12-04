@@ -13,6 +13,14 @@
         background: url('../../assets/images/dresscode_content_bg_vn.png') no-repeat center / 90%;
         aspect-ratio: 500 / 400;
 
+        &.aus {
+            background: url('../../assets/images/dresscode_content_bg_aus.png') no-repeat center / 90%;
+
+            .grid {
+                gap: 0%;
+            }
+        }
+
         .divider {
             img {
                 max-width: 76px;

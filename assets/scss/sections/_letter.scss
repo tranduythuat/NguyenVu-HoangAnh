@@ -84,6 +84,13 @@
         }
     }
 
+    &.aus .content {
+        background: url('../../assets/images/letter_aus.png');
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
     @media (max-width: 500px) {
         .content {
             img {
