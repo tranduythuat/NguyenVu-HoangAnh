@@ -181,31 +181,6 @@
       gsap.set(".container", { display: "block", opacity: 1 });
       playCoupleVideo();
 
-      document.querySelectorAll(".couple-video").forEach((video) => {
-        video.muted = true;
-        video.playsInline = true;
-
-        const showStatus = () => {
-          alert(
-            "Video Debug\n\n" +
-            "Can play: " + video.canPlayType("video/mp4") + "\n" +
-            "Ready state: " + video.readyState + "\n" +
-            "Network state: " + video.networkState + "\n" +
-            "Paused: " + video.paused + "\n" +
-            "Error code: " + (video.error?.code || "None") + "\n" +
-            "Error message: " + (video.error?.message || "None") + "\n" +
-            "Current source: " + video.currentSrc
-          );
-        };
-
-        video.addEventListener("error", showStatus);
-        video.addEventListener("loadedmetadata", showStatus);
-
-        video.play().catch((error) => {
-          alert("Autoplay Error:\n" + error.name + "\n" + error.message);
-        });
-      });
-
       requestAnimationFrame(initMainContent);
       return;
     }
