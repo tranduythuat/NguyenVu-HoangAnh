@@ -214,20 +214,20 @@
       markCardOpened();
 
       // Phải gọi ngay trong sự kiện click
-      coupleVideo.muted = true;
-      coupleVideo.playsInline = true;
-      const playPromise = coupleVideo.play();
+      // coupleVideo.muted = true;
+      // coupleVideo.playsInline = true;
+      // const playPromise = coupleVideo.play();
 
-      if (playPromise) {
-        console.log("Video play promise returned");
-        playPromise
-          .then(() => {
-            console.log("Video playing!");
-          })
-          .catch((error) => {
-            console.error("Video error:", error.name);
-          });
-      }
+      // if (playPromise) {
+      //   console.log("Video play promise returned");
+      //   playPromise
+      //     .then(() => {
+      //       console.log("Video playing!");
+      //     })
+      //     .catch((error) => {
+      //       console.error("Video error:", error.name);
+      //     });
+      // }
 
       // Sau đó mới chạy animation
       if (audio && audio.paused) {
