@@ -222,10 +222,10 @@
         console.log("Video play promise returned");
         playPromise
           .then(() => {
-            alert("Video playing!");
+            console.log("Video playing!");
           })
           .catch((error) => {
-            alert("Video error:", error.name);
+            console.error("Video error:", error.name);
           });
       }
 
