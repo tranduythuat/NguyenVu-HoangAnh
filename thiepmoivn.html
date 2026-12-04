@@ -328,7 +328,7 @@
           CHÚNG MÌNH XIN PHÉP GỬI ĐẾN ANH/CHỊ/BẠN <br>
           BẢNG MÀU GỢI Ý CHO NGÀY VUI NÀY.
         </div>
-        <div class="grid">
+        <div class="grid color-grid">
           <div class="item color1">
             <div class="icon">
               <img src="assets/images/icons/xanh_khoi.png" alt="">
@@ -620,48 +620,13 @@
         <!-- <a href="assets/images/couple/end.jpg" class="couple-img glightbox" data-gallery="wedding-gallery"
           data-animate="flip" aria-label="View photo"></a> -->
         <div class="video-box">
-          <video class="couple-video" width="300" height="170" muted loop playsinline webkit-playsinline preload="none">
+          <video class="couple-video" width="300" height="170" autoplay muted loop playsinline webkit-playsinline
+            preload="auto" poster="assets/images/couple/29.jpg">
             <source
               src="https://pub-d341ea7ec201435598469d75d8c4a056.r2.dev/NguyenVu-HoangAnh/videos/Angie-Tony-Timelapse.mp4"
               type="video/mp4">
             Trình duyệt của bạn không hỗ trợ thẻ video.
           </video>
-          <script>
-            alert("JavaScript đang hoạt động!");
-
-            window.addEventListener("load", function () {
-              alert("Trang đã load xong!");
-
-              const video = document.querySelector(".couple-video");
-
-              alert(video ? "Đã tìm thấy video!" : "Không tìm thấy video!");
-
-              document.querySelectorAll(".couple-video").forEach((video) => {
-                video.muted = true;
-                video.playsInline = true;
-
-                const showStatus = () => {
-                  alert(
-                    "Video Debug\n\n" +
-                    "Can play: " + video.canPlayType("video/mp4") + "\n" +
-                    "Ready state: " + video.readyState + "\n" +
-                    "Network state: " + video.networkState + "\n" +
-                    "Paused: " + video.paused + "\n" +
-                    "Error code: " + (video.error?.code || "None") + "\n" +
-                    "Error message: " + (video.error?.message || "None") + "\n" +
-                    "Current source: " + video.currentSrc
-                  );
-                };
-
-                video.addEventListener("error", showStatus);
-                video.addEventListener("loadedmetadata", showStatus);
-
-                video.play().catch((error) => {
-                  alert("Autoplay Error:\n" + error.name + "\n" + error.message);
-                });
-              });
-            });
-          </script>
           <div class="video-overlay">
             <h2>The Story Continues.</h2>
             <p>See You There!</p>

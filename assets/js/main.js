@@ -151,6 +151,8 @@
       .from(".color2", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
       .from(".color3", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
       .from(".color4", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
+      .from(".color5", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
+      .from(".color6", { x: -100, opacity: 0, duration: 0.8 }, "-=0.4")
   }
 
   function initPage() {
@@ -167,19 +169,9 @@
       window.history.replaceState({}, "", url);
     }
 
-    function playCoupleVideo() {
-      if (!coupleVideo) return;
-      coupleVideo.play().catch((err) => {
-        alert("Autoplay Error:\n" + error.name + "\n" + error.message);
-      });
-    }
-
-
-
     if (isCardOpened) {
       gsap.set(".letter-section", { display: "none", opacity: 0 });
       gsap.set(".container", { display: "block", opacity: 1 });
-      playCoupleVideo();
 
       requestAnimationFrame(initMainContent);
       return;
@@ -210,7 +202,7 @@
 
           // 💥 Re-init animation cho container
           initMainContent();
-          playCoupleVideo();
+          // playCoupleVideo();
           // initMusic();
 
           // initDresscodeAnimation();
@@ -221,6 +213,23 @@
     openCard.addEventListener("click", () => {
       markCardOpened();
 
+      // Phải gọi ngay trong sự kiện click
+      coupleVideo.muted = true;
+      coupleVideo.playsInline = true;
+      const playPromise = coupleVideo.play();
+
+      if (playPromise) {
+        console.log("Video play promise returned");
+        playPromise
+          .then(() => {
+            alert("Video playing!");
+          })
+          .catch((error) => {
+            alert("Video error:", error.name);
+          });
+      }
+
+      // Sau đó mới chạy animation
       if (audio && audio.paused) {
         audio.play().catch(err => {
           console.log("Autoplay blocked:", err);
