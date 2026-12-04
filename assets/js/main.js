@@ -174,10 +174,22 @@
       });
     }
 
+
+
     if (isCardOpened) {
       gsap.set(".letter-section", { display: "none", opacity: 0 });
       gsap.set(".container", { display: "block", opacity: 1 });
       playCoupleVideo();
+      const video = document.querySelector(".couple-video");
+
+      console.log({
+        canPlay: video.canPlayType("video/mp4"),
+        readyState: video.readyState,
+        networkState: video.networkState,
+        error: video.error,
+        paused: video.paused,
+        currentSrc: video.currentSrc
+      });
       requestAnimationFrame(initMainContent);
       return;
     }
