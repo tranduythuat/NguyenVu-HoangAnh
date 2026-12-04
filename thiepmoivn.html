@@ -626,6 +626,17 @@
               type="video/mp4">
             Trình duyệt của bạn không hỗ trợ thẻ video.
           </video>
+          <script>
+            alert("JavaScript đang hoạt động!");
+
+            window.addEventListener("load", function () {
+              alert("Trang đã load xong!");
+
+              const video = document.querySelector(".couple-video");
+
+              alert(video ? "Đã tìm thấy video!" : "Không tìm thấy video!");
+            });
+          </script>
           <div class="video-overlay">
             <h2>The Story Continues.</h2>
             <p>See You There!</p>
