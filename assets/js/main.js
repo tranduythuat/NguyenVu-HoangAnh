@@ -170,7 +170,7 @@
     function playCoupleVideo() {
       if (!coupleVideo) return;
       coupleVideo.play().catch((err) => {
-        console.log("Video playback blocked:", err);
+        alert("Autoplay Error:\n" + error.name + "\n" + error.message);
       });
     }
 
@@ -180,16 +180,32 @@
       gsap.set(".letter-section", { display: "none", opacity: 0 });
       gsap.set(".container", { display: "block", opacity: 1 });
       playCoupleVideo();
-      const video = document.querySelector(".couple-video");
 
-      console.log({
-        canPlay: video.canPlayType("video/mp4"),
-        readyState: video.readyState,
-        networkState: video.networkState,
-        error: video.error,
-        paused: video.paused,
-        currentSrc: video.currentSrc
+      document.querySelectorAll(".couple-video").forEach((video) => {
+        video.muted = true;
+        video.playsInline = true;
+
+        const showStatus = () => {
+          alert(
+            "Video Debug\n\n" +
+            "Can play: " + video.canPlayType("video/mp4") + "\n" +
+            "Ready state: " + video.readyState + "\n" +
+            "Network state: " + video.networkState + "\n" +
+            "Paused: " + video.paused + "\n" +
+            "Error code: " + (video.error?.code || "None") + "\n" +
+            "Error message: " + (video.error?.message || "None") + "\n" +
+            "Current source: " + video.currentSrc
+          );
+        };
+
+        video.addEventListener("error", showStatus);
+        video.addEventListener("loadedmetadata", showStatus);
+
+        video.play().catch((error) => {
+          alert("Autoplay Error:\n" + error.name + "\n" + error.message);
+        });
       });
+
       requestAnimationFrame(initMainContent);
       return;
     }
