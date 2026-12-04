@@ -344,8 +344,8 @@ div:where(.swal2-container) img:where(.swal2-image) {
 }
 .letter-section .content img.click {
   max-width: 35px;
-  top: 78%;
-  left: 54%;
+  top: 60%;
+  left: 52%;
 }
 .letter-section .content .text-open {
   position: absolute;
@@ -375,6 +375,9 @@ div:where(.swal2-container) img:where(.swal2-image) {
   }
   .letter-section .content img.right {
     max-width: 50vw;
+  }
+  .letter-section .content img.click {
+    max-width: 7vw;
   }
   .letter-section .content .text-open {
     font-size: 2.8vw;

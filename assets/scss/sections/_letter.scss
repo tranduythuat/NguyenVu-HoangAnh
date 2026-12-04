@@ -47,8 +47,8 @@
 
             &.click {
                 max-width: 35px;
-                top: 78%;
-                left: 54%;
+                top: 60%;
+                left: 52%;
             }
         }
 
@@ -93,6 +93,10 @@
 
                 &.right {
                     max-width: calc((250 / 500) * 100vw);
+                }
+
+                &.click {
+                    max-width: calc((35 / 500) * 100vw);
                 }
             }
 
