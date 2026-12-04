@@ -1351,6 +1351,9 @@ div:where(.swal2-container) img:where(.swal2-image) {
   width: 100%;
   max-width: 300px;
   aspect-ratio: 300/170;
+  display: block;
+  object-fit: cover;
+  object-position: center;
 }
 .end .content .text-block {
   max-width: 338px;

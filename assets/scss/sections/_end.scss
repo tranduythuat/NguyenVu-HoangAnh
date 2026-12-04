@@ -72,6 +72,9 @@
             width: 100%;
             max-width: 300px;
             aspect-ratio: 300 / 170;
+            display: block;
+            object-fit: cover;
+            object-position: center;
         }
 
 
